@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-11-28",
+  "as_of_utc": "2026-11-29",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -207,7 +207,7 @@
       "description": "C(H+A)RM build diary — a CRM for Human & Agent collaboration, built in public with Claude Code. Framework: github.com/tonydzi/charm-os. English diary, longreads & reusable artifacts. RU: Telegram @ClawRus.",
       "fork": false,
       "name": "clawrush",
-      "pushed_at": "2026-11-28T06:57:23Z",
+      "pushed_at": "2026-11-29T04:09:18Z",
       "url": "https://github.com/tonydzi/clawrush"
     },
     {
@@ -263,7 +263,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-11-28T08:06:47Z",
+      "pushed_at": "2026-11-29T08:04:39Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -495,7 +495,7 @@
       "description": "The Journey — a build-in-public book of a 60-day human+AI collaboration. Two voices (Tony & Mycroft), human + machine readable. Palo Alto AI Research Lab.",
       "fork": false,
       "name": "the-journey",
-      "pushed_at": "2026-11-27T05:35:46Z",
+      "pushed_at": "2026-11-29T05:34:27Z",
       "url": "https://github.com/tonydzi/the-journey"
     },
     {
@@ -512,7 +512,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-11-27T13:45:20Z",
+      "pushed_at": "2026-11-29T05:30:19Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -613,14 +613,14 @@
         "url": "https://github.com/huggingface/cookbook/pull/366"
       },
       {
-        "created_at": "2026-11-28T05:33:36Z",
-        "repository": "anima-research/agent-framework",
-        "title": "fix(mcpl): an initialize error with no string message says the server gave none, with its code",
-        "url": "https://github.com/anima-research/agent-framework/pull/1074"
+        "created_at": "2026-11-29T02:03:07Z",
+        "repository": "oraios/serena",
+        "title": "fix(hooks): read the hook payload from stdin as UTF-8 (#2303)",
+        "url": "https://github.com/oraios/serena/pull/2305"
       }
     ],
     "large_vendor_projects": 8,
-    "merged": 89,
+    "merged": 90,
     "merged_projects": 51,
     "open": 55,
     "open_projects": 52,
@@ -666,6 +666,11 @@
         "repository": "UKGovernmentBEIS/inspect_ai"
       },
       {
+        "last": "2026-11-28",
+        "merged": 6,
+        "repository": "eugeniughelbur/obsidian-second-brain"
+      },
+      {
         "last": "2026-11-27",
         "merged": 6,
         "repository": "doobidoo/mcp-memory-service"
@@ -679,11 +684,6 @@
         "last": "2026-11-16",
         "merged": 1,
         "repository": "embeddings-benchmark/mteb"
-      },
-      {
-        "last": "2026-11-14",
-        "merged": 1,
-        "repository": "osaurus-ai/osaurus"
       }
     ]
   }
