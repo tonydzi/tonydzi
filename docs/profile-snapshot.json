@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-11-29",
+  "as_of_utc": "2026-11-30",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -79,7 +79,7 @@
       "description": "Tools that produce evidence about what an AI agent actually did — gates, attestation, output verification, benchmarks. Inclusion bar: name the artifact a human can inspect later.",
       "fork": false,
       "name": "awesome-verified-agents",
-      "pushed_at": "2026-11-28T01:41:04Z",
+      "pushed_at": "2026-11-30T01:39:15Z",
       "url": "https://github.com/tonydzi/awesome-verified-agents"
     },
     {
@@ -207,7 +207,7 @@
       "description": "C(H+A)RM build diary — a CRM for Human & Agent collaboration, built in public with Claude Code. Framework: github.com/tonydzi/charm-os. English diary, longreads & reusable artifacts. RU: Telegram @ClawRus.",
       "fork": false,
       "name": "clawrush",
-      "pushed_at": "2026-11-29T04:09:18Z",
+      "pushed_at": "2026-11-30T10:53:08Z",
       "url": "https://github.com/tonydzi/clawrush"
     },
     {
@@ -263,7 +263,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-11-29T08:04:39Z",
+      "pushed_at": "2026-11-30T08:24:57Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -447,7 +447,7 @@
       "description": "A second brain for Claude Code and Codex that keeps receipts, following Karpathy's LLM Wiki pattern: the agent keeps your markdown vault. Skills as a plugin marketplace, opt-in memory over MCP, vault templates, a CRM engine. MIT.",
       "fork": false,
       "name": "second-brain-starter-kit",
-      "pushed_at": "2026-11-27T03:37:55Z",
+      "pushed_at": "2026-11-30T06:56:16Z",
       "url": "https://github.com/tonydzi/second-brain-starter-kit"
     },
     {
@@ -468,10 +468,10 @@
     },
     {
       "archived": false,
-      "description": "Agent memory for Claude Code, Cursor, Codex: MCP server + Graph RAG over your Obsidian or markdown notes, a search layer for a Karpathy-style LLM Wiki. Wikilinks are the graph, SQLite the only store.",
+      "description": "Memory for Claude Code, Cursor and Codex over the markdown notes you already keep: an MCP server that follows your [[wikilinks]] as a graph. One SQLite file, no LLM API key, MIT. Works with Obsidian vaults.",
       "fork": false,
       "name": "sqlite-graph-memory",
-      "pushed_at": "2026-11-25T01:16:28Z",
+      "pushed_at": "2026-11-30T11:20:05Z",
       "url": "https://github.com/tonydzi/sqlite-graph-memory"
     },
     {
@@ -512,7 +512,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-11-29T05:30:19Z",
+      "pushed_at": "2026-11-30T03:41:02Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -613,17 +613,17 @@
         "url": "https://github.com/huggingface/cookbook/pull/366"
       },
       {
-        "created_at": "2026-11-29T02:03:07Z",
-        "repository": "oraios/serena",
-        "title": "fix(hooks): read the hook payload from stdin as UTF-8 (#2303)",
-        "url": "https://github.com/oraios/serena/pull/2305"
+        "created_at": "2026-11-30T01:23:33Z",
+        "repository": "doobidoo/mcp-memory-service",
+        "title": "fix(handlers): import debug and time_parser from the real utils package (#1998)",
+        "url": "https://github.com/doobidoo/mcp-memory-service/pull/2161"
       }
     ],
     "large_vendor_projects": 8,
-    "merged": 90,
+    "merged": 91,
     "merged_projects": 51,
     "open": 55,
-    "open_projects": 52,
+    "open_projects": 51,
     "projects": [
       {
         "last": "2026-10-05",
@@ -666,6 +666,11 @@
         "repository": "UKGovernmentBEIS/inspect_ai"
       },
       {
+        "last": "2026-11-30",
+        "merged": 2,
+        "repository": "osaurus-ai/osaurus"
+      },
+      {
         "last": "2026-11-28",
         "merged": 6,
         "repository": "eugeniughelbur/obsidian-second-brain"
@@ -679,11 +684,6 @@
         "last": "2026-11-24",
         "merged": 1,
         "repository": "modelscope/FunASR"
-      },
-      {
-        "last": "2026-11-16",
-        "merged": 1,
-        "repository": "embeddings-benchmark/mteb"
       }
     ]
   }
