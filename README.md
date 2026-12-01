@@ -2,6 +2,7 @@
 Profile: github.com/tonydzi. Editorial owner: the existing weekly maintenance routine.
 Keep profile-specific content; generic repository footers and kit catalogs do not belong here.
 PROFILE-ACTIVITY is maintained by tools/refresh_profile.py.
+CODE-VOLUME is refreshed daily from the lab's machines by a local counter (aggregate numbers only).
 BLOG-POST-LIST is maintained by .github/workflows/blog-post-workflow.yml.
 Public repository inventory: docs/REPOSITORIES.md. Maintenance: tools/README.md.
 -->
@@ -62,6 +63,12 @@ Everything else is a smaller tool or an experiment, listed in the [catalog](docs
 - [NVIDIA SkillSpector #807](https://github.com/NVIDIA/SkillSpector/pull/807): documentation fix for broken source links in the LLM analyzer docs. Merged 14 October 2026.
 - [UK AISI Inspect #4769](https://github.com/UKGovernmentBEIS/inspect_ai/pull/4769): decide a grader panel by strict majority rather than mode. Merged 1 September 2026.
 - [Obsidian Second Brain #377](https://github.com/eugeniughelbur/obsidian-second-brain/pull/377): flag a source that calls itself unverified but has no source-quality field. Merged 28 October 2026.
+
+## Code volume
+
+<!-- CODE-VOLUME:START -->
+Measured 2026-12-01 UTC on the lab's own machines, mostly private infrastructure code. **1.34M lines** of our own code in 6,587 unique files, **29% of them tests**. Last 30 days: **+540k lines (about 18,015 a day)**. Written mostly by coding agents that I direct, review and gate with tests that must fail on broken code. Counted once per unique file content; third-party clones, vendored code, environments, backups and sync copies are excluded, and files synced in from other machines can count as new.
+<!-- CODE-VOLUME:END -->
 
 ## Upstream pull requests, merged and in review
 
