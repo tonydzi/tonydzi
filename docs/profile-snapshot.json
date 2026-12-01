@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-11-30",
+  "as_of_utc": "2026-12-01",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -175,7 +175,7 @@
       "description": "One-character category icons in Claude Desktop session titles, because the sidebar group API is gated off",
       "fork": false,
       "name": "claude-session-icons",
-      "pushed_at": "2026-11-14T04:58:10Z",
+      "pushed_at": "2026-12-01T01:33:59Z",
       "url": "https://github.com/tonydzi/claude-session-icons"
     },
     {
@@ -207,7 +207,7 @@
       "description": "C(H+A)RM build diary — a CRM for Human & Agent collaboration, built in public with Claude Code. Framework: github.com/tonydzi/charm-os. English diary, longreads & reusable artifacts. RU: Telegram @ClawRus.",
       "fork": false,
       "name": "clawrush",
-      "pushed_at": "2026-11-30T10:53:08Z",
+      "pushed_at": "2026-12-01T18:00:09Z",
       "url": "https://github.com/tonydzi/clawrush"
     },
     {
@@ -263,7 +263,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-11-30T08:24:57Z",
+      "pushed_at": "2026-12-01T08:06:23Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -471,7 +471,7 @@
       "description": "Memory for Claude Code, Cursor and Codex over the markdown notes you already keep: an MCP server that follows your [[wikilinks]] as a graph. One SQLite file, no LLM API key, MIT. Works with Obsidian vaults.",
       "fork": false,
       "name": "sqlite-graph-memory",
-      "pushed_at": "2026-11-30T11:20:05Z",
+      "pushed_at": "2026-11-30T14:16:13Z",
       "url": "https://github.com/tonydzi/sqlite-graph-memory"
     },
     {
@@ -495,7 +495,7 @@
       "description": "The Journey — a build-in-public book of a 60-day human+AI collaboration. Two voices (Tony & Mycroft), human + machine readable. Palo Alto AI Research Lab.",
       "fork": false,
       "name": "the-journey",
-      "pushed_at": "2026-11-29T05:34:27Z",
+      "pushed_at": "2026-12-01T05:44:09Z",
       "url": "https://github.com/tonydzi/the-journey"
     },
     {
@@ -512,7 +512,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-11-30T03:41:02Z",
+      "pushed_at": "2026-12-01T17:55:00Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -576,8 +576,8 @@
   "scope": {
     "own_archived": 0,
     "own_public_non_fork": 71,
-    "public_forks_excluded": 192,
-    "public_repositories": 263
+    "public_forks_excluded": 194,
+    "public_repositories": 265
   },
   "source": "GitHub public REST repositories and GraphQL merged/open PR search",
   "upstream_pull_requests": {
@@ -613,17 +613,17 @@
         "url": "https://github.com/huggingface/cookbook/pull/366"
       },
       {
-        "created_at": "2026-11-30T01:23:33Z",
-        "repository": "doobidoo/mcp-memory-service",
-        "title": "fix(handlers): import debug and time_parser from the real utils package (#1998)",
-        "url": "https://github.com/doobidoo/mcp-memory-service/pull/2161"
+        "created_at": "2026-12-01T18:13:39Z",
+        "repository": "browserbase/stagehand",
+        "title": "fix(extension): send code and keyCode for F1-F12 and Insert in keyPress",
+        "url": "https://github.com/browserbase/stagehand/pull/3594"
       }
     ],
     "large_vendor_projects": 8,
-    "merged": 91,
+    "merged": 92,
     "merged_projects": 51,
     "open": 55,
-    "open_projects": 51,
+    "open_projects": 52,
     "projects": [
       {
         "last": "2026-10-05",
@@ -666,6 +666,11 @@
         "repository": "UKGovernmentBEIS/inspect_ai"
       },
       {
+        "last": "2026-12-01",
+        "merged": 7,
+        "repository": "doobidoo/mcp-memory-service"
+      },
+      {
         "last": "2026-11-30",
         "merged": 2,
         "repository": "osaurus-ai/osaurus"
@@ -674,11 +679,6 @@
         "last": "2026-11-28",
         "merged": 6,
         "repository": "eugeniughelbur/obsidian-second-brain"
-      },
-      {
-        "last": "2026-11-27",
-        "merged": 6,
-        "repository": "doobidoo/mcp-memory-service"
       },
       {
         "last": "2026-11-24",
