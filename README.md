@@ -75,7 +75,7 @@ Measured 2026-12-01 UTC on the lab's own machines, mostly private infrastructure
 These are contributions to other owners' public repositories. Merged work, open proposals and closed submissions remain distinct in the [full contribution ledger](https://tonydzi.github.io/contributions/).
 
 <!-- PROFILE-ACTIVITY:START -->
-Live from the GitHub API, verified 2026-12-01 UTC. Own repositories and awesome-/registry-list entries are not counted.
+Live from the GitHub API, verified 2026-12-03 UTC. Own repositories and awesome-/registry-list entries are not counted.
 
 **92 pull requests merged into 51 upstream projects** (8 of them at large tech companies and labs) · **55 more open in review** across 52 projects · [full list with live status](https://tonydzi.github.io/contributions/)
 
