@@ -142,11 +142,11 @@ The DOI links identify the individual research records; earlier versions remain 
 [Clawrush](https://github.com/tonydzi/clawrush) records what was built, what broke and what was learned. The feed below updates automatically. [The Journey](https://github.com/tonydzi/the-journey) is the longer build-in-public book, with human-readable chapters and a machine-readable edition.
 
 <!-- BLOG-POST-LIST:START -->
+- [Exploratory Audit of a 10-Snippet Multi-LLM Code Review Gate Across 14 Provider Configs &lpar;420 Cells&rpar;](https://github.com/tonydzi/clawrush/blob/main/longreads/multi-llm-code-review-effort-gate-2026-12-02.md) &nbsp;<sub>Dec 2, 2026</sub>
 - [LinkedIn banned me &quot;permanently&quot;. Here is how I am fighting to get it back, step by step](https://github.com/tonydzi/clawrush/blob/main/longreads/linkedin-ban-recovery-playbook.md) &nbsp;<sub>Dec 1, 2026</sub>
 - [Daily longread, 27 November 2026](https://github.com/tonydzi/clawrush/blob/main/longreads/20261127.md) &nbsp;<sub>Nov 30, 2026</sub>
 - [We Tested 12 AI Agent Harnesses on an 8-Machine Fleet: Why 394K Stars Can Wreck Your Security and Token Budget](https://github.com/tonydzi/clawrush/blob/main/longreads/ai-agent-harnesses-benchmark-8-machine-fleet-2026-11-28.md) &nbsp;<sub>Nov 28, 2026</sub>
-- [The Secret of the Effort Knob: Why Low Effort Makes an AI Cofounder a Bold Pirate and High Effort Turns It Into a Diplomat](https://github.com/tonydzi/clawrush/blob/main/longreads/effort-knob-pirate-vs-diplomat-2026-11-28.md) &nbsp;<sub>Nov 28, 2026</sub>
-- [14-Day Hot Agent Memory: Why 80%+ of Operational Agent Recall Lives in the Last Two Weeks &lpar;And How a 20ms Cold Layer Covers the Rest&rpar;](https://github.com/tonydzi/clawrush/blob/main/longreads/hot-agent-memory-14-day-window-2026-11-28.md) &nbsp;<sub>Nov 28, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [The Secret of the Effort Knob: Why Low Effort Makes an AI Cofounder a Bold Pirate and High Effort Turns It Into a Diplomat](https://github.com/tonydzi/clawrush/blob/main/longreads/effort-knob-pirate-vs-diplomat-2026-11-28.md) &nbsp;<sub>Nov 28, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 ## Working approach
 
