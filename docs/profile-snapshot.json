@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-03",
+  "as_of_utc": "2026-12-04",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -47,7 +47,7 @@
       "description": "Claude Code and Codex marketplace: text-only agent skills and plugins by tonydzi",
       "fork": false,
       "name": "agent-plugins",
-      "pushed_at": "2026-12-03T00:14:43Z",
+      "pushed_at": "2026-12-04T00:14:58Z",
       "url": "https://github.com/tonydzi/agent-plugins"
     },
     {
@@ -111,7 +111,7 @@
       "description": "CharmOS / C(H+A)RM — open-source framework to manage humans AND AI agents as first-class relationships, on a personal second brain, driven by the RDR loop (Recall to Deep Research). Manifest-first, Apache-2.0.",
       "fork": false,
       "name": "charm-os",
-      "pushed_at": "2026-12-03T01:48:09Z",
+      "pushed_at": "2026-12-04T02:53:16Z",
       "url": "https://github.com/tonydzi/charm-os"
     },
     {
@@ -119,7 +119,7 @@
       "description": "Every number you publish is a claim. Prove it in CI: bind each figure in your README to the artifact it came from and fail the build when they drift. No LLM, no API key, no dependencies.",
       "fork": false,
       "name": "claim-check",
-      "pushed_at": "2026-12-03T01:46:55Z",
+      "pushed_at": "2026-12-03T05:00:17Z",
       "url": "https://github.com/tonydzi/claim-check"
     },
     {
@@ -127,7 +127,7 @@
       "description": "Make Claude Code behave consistently across repos, sessions and humans: rules-as-files governance with precedence, declined-decisions journal, objection sparring. Sanitized from a live production system. Free, MIT.",
       "fork": false,
       "name": "claude-bible",
-      "pushed_at": "2026-12-01T21:18:52Z",
+      "pushed_at": "2026-12-04T02:53:19Z",
       "url": "https://github.com/tonydzi/claude-bible"
     },
     {
@@ -191,7 +191,7 @@
       "description": "Run AI agents across machines without state drift: consensus protocol (propose/counter/accept/commit), dual-rail message bus, ACK discipline, self-healing sync. Formerly claude-consensus. Free, MIT.",
       "fork": false,
       "name": "claw-consensus",
-      "pushed_at": "2026-12-03T01:58:25Z",
+      "pushed_at": "2026-12-04T02:56:38Z",
       "url": "https://github.com/tonydzi/claw-consensus"
     },
     {
@@ -207,7 +207,7 @@
       "description": "C(H+A)RM build diary — a CRM for Human & Agent collaboration, built in public with Claude Code. Framework: github.com/tonydzi/charm-os. English diary, longreads & reusable artifacts. RU: Telegram @ClawRus.",
       "fork": false,
       "name": "clawrush",
-      "pushed_at": "2026-12-02T07:45:10Z",
+      "pushed_at": "2026-12-04T02:54:14Z",
       "url": "https://github.com/tonydzi/clawrush"
     },
     {
@@ -263,7 +263,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-02T08:07:40Z",
+      "pushed_at": "2026-12-03T08:14:18Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -295,7 +295,7 @@
       "description": "Pre-registered A/B/C benchmark: Superpowers vs OpenSpec vs baseline, on real brownfield ops code. Methodology frozen before runs; results published either way.",
       "fork": false,
       "name": "harness-abc-bench",
-      "pushed_at": "2026-11-14T05:17:49Z",
+      "pushed_at": "2026-12-04T02:50:12Z",
       "url": "https://github.com/tonydzi/harness-abc-bench"
     },
     {
@@ -303,7 +303,7 @@
       "description": "Search the last 14 days of ALL your coding-agent sessions (Claude Code, Codex, Gemini CLI) in one place. One Python file, stdlib + SQLite FTS5, no LLM, no server. Works without distillation.",
       "fork": false,
       "name": "hot-session-search",
-      "pushed_at": "2026-12-03T01:58:30Z",
+      "pushed_at": "2026-12-04T02:49:18Z",
       "url": "https://github.com/tonydzi/hot-session-search"
     },
     {
@@ -375,7 +375,7 @@
       "description": "Quick code-graded eval of every LLM you can reach: Claude, Codex, Cursor, Gemini, DeepSeek, Kimi, Qwen, GLM, Grok. Paste one prompt to your agent.",
       "fork": false,
       "name": "model-eval-kit",
-      "pushed_at": "2026-11-28T01:33:32Z",
+      "pushed_at": "2026-12-03T04:46:09Z",
       "url": "https://github.com/tonydzi/model-eval-kit"
     },
     {
@@ -423,7 +423,7 @@
       "description": "Outbound ledger + daily harvest digest for your PRs and issues in other people's repos. One file, stdlib, gh CLI, zero LLM.",
       "fork": false,
       "name": "pr-watch",
-      "pushed_at": "2026-12-03T01:47:51Z",
+      "pushed_at": "2026-12-04T02:52:51Z",
       "url": "https://github.com/tonydzi/pr-watch"
     },
     {
@@ -447,7 +447,7 @@
       "description": "A second brain for Claude Code and Codex that keeps receipts, following Karpathy's LLM Wiki pattern: the agent keeps your markdown vault. Skills as a plugin marketplace, opt-in memory over MCP, vault templates, a CRM engine. MIT.",
       "fork": false,
       "name": "second-brain-starter-kit",
-      "pushed_at": "2026-12-02T02:01:38Z",
+      "pushed_at": "2026-12-04T02:53:14Z",
       "url": "https://github.com/tonydzi/second-brain-starter-kit"
     },
     {
@@ -479,7 +479,7 @@
       "description": "Memory for Claude Code, Cursor and Codex over the markdown notes you already keep: an MCP server that follows your [[wikilinks]] as a graph. One SQLite file, no LLM API key, MIT. Works with Obsidian vaults.",
       "fork": false,
       "name": "sqlite-graph-memory",
-      "pushed_at": "2026-12-02T03:45:22Z",
+      "pushed_at": "2026-12-04T02:59:20Z",
       "url": "https://github.com/tonydzi/sqlite-graph-memory"
     },
     {
@@ -495,7 +495,7 @@
       "description": "Connect Claude (or any MCP client) to your own Telegram in ~15 minutes: setup prompt for Claude Code/Codex, production patches (shared daemon, extra tools, multi-account), watchdog, and every gotcha that cost us hours. On top of chigwell/telegram-mcp.",
       "fork": false,
       "name": "telegram-mcp-kit",
-      "pushed_at": "2026-11-21T01:35:14Z",
+      "pushed_at": "2026-12-04T02:55:55Z",
       "url": "https://github.com/tonydzi/telegram-mcp-kit"
     },
     {
@@ -503,7 +503,7 @@
       "description": "The Journey — a build-in-public book of a 60-day human+AI collaboration. Two voices (Tony & Mycroft), human + machine readable. Palo Alto AI Research Lab.",
       "fork": false,
       "name": "the-journey",
-      "pushed_at": "2026-12-01T05:44:09Z",
+      "pushed_at": "2026-12-03T05:40:19Z",
       "url": "https://github.com/tonydzi/the-journey"
     },
     {
@@ -520,7 +520,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-01T22:29:30Z",
+      "pushed_at": "2026-12-03T03:41:40Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -544,7 +544,7 @@
       "description": "Your LLM reviewer said APPROVE. Did it? A structured verdict contract: prompt rule + parser + exit-code gate in one stdlib file, with the 42 counterexamples that forced every line. Free, MIT.",
       "fork": false,
       "name": "verdict-contract",
-      "pushed_at": "2026-12-02T01:50:35Z",
+      "pushed_at": "2026-12-04T02:53:21Z",
       "url": "https://github.com/tonydzi/verdict-contract"
     },
     {
@@ -568,7 +568,7 @@
       "description": "Voice -> text -> your personal knowledge base. A primitive, not a platform: 4 small Python scripts turn voice notes into linked, tagged, searchable markdown.",
       "fork": false,
       "name": "voice2brain",
-      "pushed_at": "2026-11-14T04:58:00Z",
+      "pushed_at": "2026-12-04T02:56:06Z",
       "url": "https://github.com/tonydzi/voice2brain"
     },
     {
@@ -576,7 +576,7 @@
       "description": "Link WhatsApp to Claude (or any MCP client) in ~20 minutes: a live self-refreshing QR page that makes pairing actually work, production patches, and 12 field gotchas. On top of @sjawhar/whatsapp-mcp.",
       "fork": false,
       "name": "whatsapp-mcp-kit",
-      "pushed_at": "2026-12-03T01:55:05Z",
+      "pushed_at": "2026-12-04T02:50:23Z",
       "url": "https://github.com/tonydzi/whatsapp-mcp-kit"
     }
   ],
@@ -584,8 +584,8 @@
   "scope": {
     "own_archived": 0,
     "own_public_non_fork": 72,
-    "public_forks_excluded": 195,
-    "public_repositories": 267
+    "public_forks_excluded": 196,
+    "public_repositories": 268
   },
   "source": "GitHub public REST repositories and GraphQL merged/open PR search",
   "upstream_pull_requests": {
@@ -628,10 +628,10 @@
       }
     ],
     "large_vendor_projects": 8,
-    "merged": 92,
-    "merged_projects": 51,
-    "open": 55,
-    "open_projects": 52,
+    "merged": 94,
+    "merged_projects": 52,
+    "open": 54,
+    "open_projects": 51,
     "projects": [
       {
         "last": "2026-10-05",
@@ -674,8 +674,13 @@
         "repository": "UKGovernmentBEIS/inspect_ai"
       },
       {
-        "last": "2026-12-01",
-        "merged": 7,
+        "last": "2026-12-03",
+        "merged": 1,
+        "repository": "silverstein/minutes"
+      },
+      {
+        "last": "2026-12-03",
+        "merged": 8,
         "repository": "doobidoo/mcp-memory-service"
       },
       {
@@ -687,11 +692,6 @@
         "last": "2026-11-28",
         "merged": 6,
         "repository": "eugeniughelbur/obsidian-second-brain"
-      },
-      {
-        "last": "2026-11-24",
-        "merged": 1,
-        "repository": "modelscope/FunASR"
       }
     ]
   }

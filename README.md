@@ -75,9 +75,9 @@ Measured 2026-12-01 UTC on the lab's own machines, mostly private infrastructure
 These are contributions to other owners' public repositories. Merged work, open proposals and closed submissions remain distinct in the [full contribution ledger](https://tonydzi.github.io/contributions/).
 
 <!-- PROFILE-ACTIVITY:START -->
-Live from the GitHub API, verified 2026-12-03 UTC. Own repositories and awesome-/registry-list entries are not counted.
+Live from the GitHub API, verified 2026-12-04 UTC. Own repositories and awesome-/registry-list entries are not counted.
 
-**92 pull requests merged into 51 upstream projects** (8 of them at large tech companies and labs) · **55 more open in review** across 52 projects · [full list with live status](https://tonydzi.github.io/contributions/)
+**94 pull requests merged into 52 upstream projects** (8 of them at large tech companies and labs) · **54 more open in review** across 51 projects · [full list with live status](https://tonydzi.github.io/contributions/)
 
 Merged, large vendors first:
 
@@ -89,10 +89,10 @@ Merged, large vendors first:
 - **QwenLM/qwen-code**: [4 merged](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-11-16.
 - **bytedance/deer-flow**: [1 merged](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-09-30.
 - **UKGovernmentBEIS/inspect\_ai**: [1 merged](https://github.com/UKGovernmentBEIS/inspect_ai/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-09-01.
-- **doobidoo/mcp-memory-service**: [7 merged](https://github.com/doobidoo/mcp-memory-service/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-01.
+- **silverstein/minutes**: [1 merged](https://github.com/silverstein/minutes/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-03.
+- **doobidoo/mcp-memory-service**: [8 merged](https://github.com/doobidoo/mcp-memory-service/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-03.
 - **osaurus-ai/osaurus**: [2 merged](https://github.com/osaurus-ai/osaurus/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-11-30.
 - **eugeniughelbur/obsidian-second-brain**: [6 merged](https://github.com/eugeniughelbur/obsidian-second-brain/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-11-28.
-- **modelscope/FunASR**: [1 merged](https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-11-24.
 
 In review now:
 
