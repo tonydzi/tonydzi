@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-05",
+  "as_of_utc": "2026-12-06",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -263,7 +263,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-05T04:23:30Z",
+      "pushed_at": "2026-12-06T08:07:25Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -528,7 +528,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-04T05:07:47Z",
+      "pushed_at": "2026-12-06T05:30:46Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
