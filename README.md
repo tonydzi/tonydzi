@@ -75,15 +75,14 @@ Measured 2026-12-01 UTC on the lab's own machines, mostly private infrastructure
 These are contributions to other owners' public repositories. Merged work, open proposals and closed submissions remain distinct in the [full contribution ledger](https://tonydzi.github.io/contributions/).
 
 <!-- PROFILE-ACTIVITY:START -->
-Live from the GitHub API, verified 2026-12-06 UTC. Own repositories and awesome-/registry-list entries are not counted.
+Live from the GitHub API, verified 2026-12-07 UTC. Own repositories and awesome-/registry-list entries are not counted.
 
-**94 pull requests merged into 52 upstream projects** (8 of them at large tech companies and labs) · **54 more open in review** across 51 projects · [full list with live status](https://tonydzi.github.io/contributions/)
+**93 pull requests merged into 51 upstream projects** (7 of them at large tech companies and labs) · **54 more open in review** across 51 projects · [full list with live status](https://tonydzi.github.io/contributions/)
 
 Merged, large vendors first:
 
 - **microsoft/semantic-kernel**: [1 merged](https://github.com/microsoft/semantic-kernel/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-10-05.
 - **google/adk-go**: [2 merged](https://github.com/google/adk-go/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-11-10.
-- **ChromeDevTools/chrome-devtools-mcp**: [1 merged](https://github.com/ChromeDevTools/chrome-devtools-mcp/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-10-20.
 - **google-gemini/cookbook**: [1 merged](https://github.com/google-gemini/cookbook/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-08-17.
 - **NVIDIA/SkillSpector**: [1 merged](https://github.com/NVIDIA/SkillSpector/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-10-14.
 - **QwenLM/qwen-code**: [4 merged](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-11-16.
@@ -93,6 +92,7 @@ Merged, large vendors first:
 - **doobidoo/mcp-memory-service**: [8 merged](https://github.com/doobidoo/mcp-memory-service/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-03.
 - **osaurus-ai/osaurus**: [2 merged](https://github.com/osaurus-ai/osaurus/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-11-30.
 - **eugeniughelbur/obsidian-second-brain**: [6 merged](https://github.com/eugeniughelbur/obsidian-second-brain/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-11-28.
+- **modelscope/FunASR**: [1 merged](https://github.com/modelscope/FunASR/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-11-24.
 
 In review now:
 
