@@ -87,7 +87,7 @@
       "description": "Tools that produce evidence about what an AI agent actually did — gates, attestation, output verification, benchmarks. Inclusion bar: name the artifact a human can inspect later.",
       "fork": false,
       "name": "awesome-verified-agents",
-      "pushed_at": "2026-12-09T17:22:24Z",
+      "pushed_at": "2026-12-10T20:55:47Z",
       "url": "https://github.com/tonydzi/awesome-verified-agents"
     },
     {
@@ -199,7 +199,7 @@
       "description": "Run AI agents across machines without state drift: consensus protocol (propose/counter/accept/commit), dual-rail message bus, ACK discipline, self-healing sync. Formerly claude-consensus. Free, MIT.",
       "fork": false,
       "name": "claw-consensus",
-      "pushed_at": "2026-12-10T07:55:41Z",
+      "pushed_at": "2026-12-10T21:53:19Z",
       "url": "https://github.com/tonydzi/claw-consensus"
     },
     {
@@ -292,6 +292,14 @@
     },
     {
       "archived": false,
+      "description": "Grow on GitHub by being useful, not loud: 6 agent skills (Claude Code, Codex, Gemini CLI, skills CLI) built on gh and jq, plus the 33-lane catalog we actually ran",
+      "fork": false,
+      "name": "github-growth",
+      "pushed_at": "2026-12-10T21:49:35Z",
+      "url": "https://github.com/tonydzi/github-growth"
+    },
+    {
+      "archived": false,
       "description": "Four production-readiness cookbooks for Grok: guardrails, grounded RAG with verifiable citations, evals, prompt-injection defense. Run end-to-end without an API key.",
       "fork": false,
       "name": "grok-recipes",
@@ -303,7 +311,7 @@
       "description": "Pre-registered A/B/C benchmark: Superpowers vs OpenSpec vs baseline, on real brownfield ops code. Methodology frozen before runs; results published either way.",
       "fork": false,
       "name": "harness-abc-bench",
-      "pushed_at": "2026-12-08T03:46:32Z",
+      "pushed_at": "2026-12-10T21:43:41Z",
       "url": "https://github.com/tonydzi/harness-abc-bench"
     },
     {
@@ -552,7 +560,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-10T07:55:26Z",
+      "pushed_at": "2026-12-10T19:31:29Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -584,7 +592,7 @@
       "description": "Your scheduled job says exit 0 — prove it did the work. Three stdlib-only checks: output freshness, silent no-op detection, rollout proof by reading the fact back. Sanitized from a live agent fleet. Free, MIT.",
       "fork": false,
       "name": "verified-ops-starter",
-      "pushed_at": "2026-12-09T19:21:20Z",
+      "pushed_at": "2026-12-10T21:42:19Z",
       "url": "https://github.com/tonydzi/verified-ops-starter"
     },
     {
@@ -615,9 +623,9 @@
   "schema": "public-profile-snapshot/v1",
   "scope": {
     "own_archived": 0,
-    "own_public_non_fork": 76,
-    "public_forks_excluded": 200,
-    "public_repositories": 276
+    "own_public_non_fork": 77,
+    "public_forks_excluded": 202,
+    "public_repositories": 279
   },
   "source": "GitHub public REST repositories and GraphQL merged/open PR search",
   "upstream_pull_requests": {
@@ -653,17 +661,17 @@
         "url": "https://github.com/huggingface/cookbook/pull/366"
       },
       {
-        "created_at": "2026-12-01T18:13:39Z",
-        "repository": "browserbase/stagehand",
-        "title": "fix(extension): send code and keyCode for F1-F12 and Insert in keyPress",
-        "url": "https://github.com/browserbase/stagehand/pull/3594"
+        "created_at": "2026-12-10T22:03:22Z",
+        "repository": "rhesis-ai/rhesis",
+        "title": "fix(sdk): honour RHESIS_DISABLE_CONTENT_CAPTURE in @observe/@endpoint decorators",
+        "url": "https://github.com/rhesis-ai/rhesis/pull/3499"
       }
     ],
     "large_vendor_projects": 8,
     "merged": 96,
     "merged_projects": 54,
-    "open": 53,
-    "open_projects": 50,
+    "open": 56,
+    "open_projects": 53,
     "projects": [
       {
         "last": "2026-10-05",

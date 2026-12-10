@@ -70,6 +70,8 @@ may do, and governance is theatre if no gate can prove what actually happened.
 | **[agent-leash](https://github.com/tonydzi/agent-leash)** | LEASH-8: an 8-domain control model for delegated authority, with a scorecard and the plan-vs-authorize pattern | You are about to give an agent a credential and want to bound the blast radius first |
 | **[charm-os](https://github.com/tonydzi/charm-os)** | CharmOS — humans *and* AI agents as first-class relationships on a personal second brain, driven by the recall→deep-research loop | Your CRM has rows for people and nothing for the machines doing the work |
 | **[leash-poc](https://github.com/tonydzi/leash-poc)** | A reproducible MCP tool-poisoning (line-jumping) demo and the independent plan-vs-authorize gate that contains it — own testbed, mock server, fake secret, attacks nobody | You want to see the attack your agent's tool list is exposed to before arguing about whether the leash is worth it |
+| **[anti-sycophancy-persona](https://github.com/tonydzi/anti-sycophancy-persona)** | A tough AI partner persona that argues with you instead of flattering you: Claude Code skill + plugin, with a run journal that shows which character mechanisms never fired | Your agent agrees with everything you say and you want one that pushes back with facts |
+| **[privateer-skill](https://github.com/tonydzi/privateer-skill)** | Agent skill: bold legal gray-zone moves first, a hard stop on anything illegal, no sermons | Your agent answers every business question with the slowest official route |
 
 ## Memory — what survives the context window
 
@@ -87,6 +89,7 @@ may do, and governance is theatre if no gate can prove what actually happened.
 | **[always-loaded-diet](https://github.com/tonydzi/always-loaded-diet)** | Discipline for files loaded every session (CLAUDE.md, MEMORY.md): one nightly writer, measured budgets, pointer-only lines. MEMORY.md silently truncates at 200 lines / 25KB | Your rules file grew and rules started vanishing |
 | **[claude-memory-tidy](https://github.com/tonydzi/claude-memory-tidy)** | Keep an always-loaded `MEMORY.md` from silently truncating: budget guard, orphan coverage, verbatim domain folding into hubs. Deterministic, no LLM for the mechanical parts | Your memory index grew past the harness cap and the tail stopped loading without saying so |
 | **[claude-workdir-sentry](https://github.com/tonydzi/claude-workdir-sentry)** | SessionStart hook for Claude Code that warns when a session starts outside the machine's canonical project directory — project memory, session history and CLAUDE.md are keyed to the start cwd | Your agent "forgot" everything because the session opened one folder over |
+| **[relate-vault-memory](https://github.com/tonydzi/relate-vault-memory)** | Markdown vault memory on Relate (Neo4j embedded graph DB): provenance, change history, stale-note detection, MCP tools. No LLM, no key | You want your notes as a graph with history and want to know which notes went stale |
 
 ## Gates — evidence instead of trust
 
@@ -109,6 +112,7 @@ may do, and governance is theatre if no gate can prove what actually happened.
 | **[six-agents-one-gate](https://github.com/tonydzi/six-agents-one-gate)** | One real bug, six coding agents in parallel, one deterministic zero-token gate that decides who actually fixed it: armed-red first, test receipts, tamper hash, held-out maintainer spec. 52 bug-report attempts, 52 claimed green, 3 met the spec | Six agents all report success on the same task and you need something other than their word for it |
 | **[agent-fleet-red-team](https://github.com/tonydzi/agent-fleet-red-team)** | Red-team work on our own production agent fleet: a written threat model, OWASP LLM Top 10 (2025) and MITRE ATLAS mapping with exact IDs **including the rows nothing covers**, measured refusal *and* over-refusal rates for the human-approval gate, and a prompt-injection write-up with consequences | You run agents in production and have never written down what an attacker would actually do to them |
 | **[pyvulnpatch-probe](https://github.com/tonydzi/pyvulnpatch-probe)** | Audit layer for Python vulnerability-patching benchmarks, not another benchmark: advisory-id leak census, fix-date versus model-cutoff census, hint ablation, self-report-gap scorer. Pilot subset pinned to 10 non-leaking 2025 cases, one per project | A patching benchmark reports a number and you need to know how much of it is leakage and hints |
+| **[skill-transplant](https://github.com/tonydzi/skill-transplant)** | Import a third-party agent skill without installing it: quarantine, scan, read with no tools, rewrite natively, eval gate. MIT | You found a useful skill on the internet and do not want to run a stranger's instructions as-is |
 
 ## Fleet — many machines, one mind
 
@@ -146,6 +150,7 @@ may do, and governance is theatre if no gate can prove what actually happened.
 | **[agent-plugins](https://github.com/tonydzi/agent-plugins)** | Claude Code and Codex marketplace of text-only agent skills and plugins. MIT | You want to install the lab's skills as plugins instead of copying files by hand |
 | **[pr-watch](https://github.com/tonydzi/pr-watch)** | Outbound ledger and daily harvest digest for your pull requests and issues in other people's repositories. One file, stdlib, `gh` CLI, zero LLM | You opened threads in a dozen repos and cannot say which ones are waiting on you |
 | **[claude-session-icons](https://github.com/tonydzi/claude-session-icons)** | One-character category icons in Claude Desktop session titles, with the gate probe that explains why the sidebar group API is not an option | You run dozens of sessions and the sidebar is one undifferentiated column |
+| **[palo-alto-solutions](https://github.com/tonydzi/palo-alto-solutions)** | Five fixed-scope AI agent solutions, plain text; web version at palo-alto.ai/solutions | You want what the lab offers as a fixed scope rather than as fifty repos |
 
 ## In public — the work, said out loud
 
@@ -162,6 +167,7 @@ may do, and governance is theatre if no gate can prove what actually happened.
 | **[deep-research](https://github.com/tonydzi/deep-research)** | 226 deep-research reports from this lab, distilled: why each one was run and what came back. Every question fanned out to several frontier models, then reconciled. CC BY 4.0 |
 | **[nine-buckets](https://github.com/tonydzi/nine-buckets)** | One question put to nine independent **paid** LLM accounts, each in its strongest reasoning mode, published as where they *disagree* rather than as an average. A rail is vendor#account, not vendor; failures are included by rule |
 | **[github-evidence](https://github.com/tonydzi/github-evidence)** | Every pull request, issue, review and maintainer reply of ours in other people's repositories, regenerated from the public GitHub API |
+| **[github-growth](https://github.com/tonydzi/github-growth)** | Grow on GitHub by being useful, not loud: 6 agent skills (Claude Code, Codex, Gemini CLI, skills CLI) built on gh and jq, plus the 33-lane catalog we actually ran |
 
 ---
 | **[agent-sessions](https://github.com/tonydzi/agent-sessions)** | An open corpus of full working sessions with a coding agent — real transcripts from a running fleet, published a week later with personal data scrubbed, and a reader over them. Sessions that trip a HIGH scrubber finding are dropped and backfilled, not patched | You want to see what agent work actually looks like over hours, not a curated demo |

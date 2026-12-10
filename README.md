@@ -77,7 +77,7 @@ These are contributions to other owners' public repositories. Merged work, open 
 <!-- PROFILE-ACTIVITY:START -->
 Live from the GitHub API, verified 2026-12-10 UTC. Own repositories and awesome-/registry-list entries are not counted.
 
-**96 pull requests merged into 54 upstream projects** (8 of them at large tech companies and labs) · **53 more open in review** across 50 projects · [full list with live status](https://tonydzi.github.io/contributions/)
+**96 pull requests merged into 54 upstream projects** (8 of them at large tech companies and labs) · **56 more open in review** across 53 projects · [full list with live status](https://tonydzi.github.io/contributions/)
 
 Merged, large vendors first:
 
@@ -101,7 +101,7 @@ In review now:
 - **openai/openai-cookbook**: [Add cookbook: check citation faithfulness in RAG with a zero-token gate](https://github.com/openai/openai-cookbook/pull/2880), opened 2026-07-24.
 - **QwenLM/qwen-code**: [fix\(serve\): treat an unreadable core count as no CPU signal in load admission](https://github.com/QwenLM/qwen-code/pull/18477), opened 2026-11-27.
 - **huggingface/cookbook**: [Add self-verifying search agent recipe](https://github.com/huggingface/cookbook/pull/366), opened 2026-07-24.
-- **browserbase/stagehand**: [fix\(extension\): send code and keyCode for F1-F12 and Insert in keyPress](https://github.com/browserbase/stagehand/pull/3594), opened 2026-12-01.
+- **rhesis-ai/rhesis**: [fix\(sdk\): honour RHESIS\_DISABLE\_CONTENT\_CAPTURE in @observe/@endpoint decorators](https://github.com/rhesis-ai/rhesis/pull/3499), opened 2026-12-10.
 <!-- PROFILE-ACTIVITY:END -->
 
 ## Current research and experiments
