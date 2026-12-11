@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-10",
+  "as_of_utc": "2026-12-11",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -47,7 +47,7 @@
       "description": "Claude Code and Codex marketplace: text-only agent skills and plugins by tonydzi",
       "fork": false,
       "name": "agent-plugins",
-      "pushed_at": "2026-12-10T00:16:02Z",
+      "pushed_at": "2026-12-11T03:48:20Z",
       "url": "https://github.com/tonydzi/agent-plugins"
     },
     {
@@ -63,7 +63,7 @@
       "description": "Why parallel Claude Code, Codex, Cursor and Antigravity sessions make your machine crawl: per-session MCP copies, orphaned helpers, broad searches, and what actually helps",
       "fork": false,
       "name": "agent-slowdown",
-      "pushed_at": "2026-11-19T11:57:52Z",
+      "pushed_at": "2026-12-11T01:50:14Z",
       "url": "https://github.com/tonydzi/agent-slowdown"
     },
     {
@@ -215,7 +215,7 @@
       "description": "C(H+A)RM build diary — a CRM for Human & Agent collaboration, built in public with Claude Code. Framework: github.com/tonydzi/charm-os. English diary, longreads & reusable artifacts. RU: Telegram @ClawRus.",
       "fork": false,
       "name": "clawrush",
-      "pushed_at": "2026-12-09T08:28:58Z",
+      "pushed_at": "2026-12-10T22:34:31Z",
       "url": "https://github.com/tonydzi/clawrush"
     },
     {
@@ -271,7 +271,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-10T04:25:54Z",
+      "pushed_at": "2026-12-11T04:23:43Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -295,7 +295,7 @@
       "description": "Grow on GitHub by being useful, not loud: 6 agent skills (Claude Code, Codex, Gemini CLI, skills CLI) built on gh and jq, plus the 33-lane catalog we actually ran",
       "fork": false,
       "name": "github-growth",
-      "pushed_at": "2026-12-10T21:49:35Z",
+      "pushed_at": "2026-12-11T18:14:23Z",
       "url": "https://github.com/tonydzi/github-growth"
     },
     {
@@ -319,7 +319,7 @@
       "description": "Search the last 14 days of ALL your coding-agent sessions (Claude Code, Codex, Gemini CLI) in one place. One Python file, stdlib + SQLite FTS5, no LLM, no server. Works without distillation.",
       "fork": false,
       "name": "hot-session-search",
-      "pushed_at": "2026-12-04T12:23:37Z",
+      "pushed_at": "2026-12-11T01:46:13Z",
       "url": "https://github.com/tonydzi/hot-session-search"
     },
     {
@@ -487,7 +487,7 @@
       "description": "A second brain for Claude Code and Codex that keeps receipts, following Karpathy's LLM Wiki pattern: the agent keeps your markdown vault. Skills as a plugin marketplace, opt-in memory over MCP, vault templates, a CRM engine. MIT.",
       "fork": false,
       "name": "second-brain-starter-kit",
-      "pushed_at": "2026-12-07T04:06:58Z",
+      "pushed_at": "2026-12-11T17:59:17Z",
       "url": "https://github.com/tonydzi/second-brain-starter-kit"
     },
     {
@@ -519,7 +519,7 @@
       "description": "Memory for Claude Code, Cursor and Codex over the markdown notes you already keep: an MCP server that follows your [[wikilinks]] as a graph. One SQLite file, no LLM API key, MIT. Works with Obsidian vaults.",
       "fork": false,
       "name": "sqlite-graph-memory",
-      "pushed_at": "2026-12-09T19:24:16Z",
+      "pushed_at": "2026-12-11T17:59:12Z",
       "url": "https://github.com/tonydzi/sqlite-graph-memory"
     },
     {
@@ -543,7 +543,7 @@
       "description": "The Journey — a build-in-public book of a 60-day human+AI collaboration. Two voices (Tony & Mycroft), human + machine readable. Palo Alto AI Research Lab.",
       "fork": false,
       "name": "the-journey",
-      "pushed_at": "2026-12-09T05:35:38Z",
+      "pushed_at": "2026-12-11T05:33:09Z",
       "url": "https://github.com/tonydzi/the-journey"
     },
     {
@@ -568,7 +568,7 @@
       "description": "Semantic recall over a folder of markdown notes as a local HTTP + MCP memory backend for coding agents; pluggable stores: numpy, sqlite-vec, LanceDB, Qdrant, pgvector, chDB",
       "fork": false,
       "name": "vault-recall",
-      "pushed_at": "2026-12-07T03:58:39Z",
+      "pushed_at": "2026-12-11T05:29:47Z",
       "url": "https://github.com/tonydzi/vault-recall"
     },
     {
@@ -592,7 +592,7 @@
       "description": "Your scheduled job says exit 0 — prove it did the work. Three stdlib-only checks: output freshness, silent no-op detection, rollout proof by reading the fact back. Sanitized from a live agent fleet. Free, MIT.",
       "fork": false,
       "name": "verified-ops-starter",
-      "pushed_at": "2026-12-10T21:42:19Z",
+      "pushed_at": "2026-12-11T03:48:12Z",
       "url": "https://github.com/tonydzi/verified-ops-starter"
     },
     {
@@ -624,8 +624,8 @@
   "scope": {
     "own_archived": 0,
     "own_public_non_fork": 77,
-    "public_forks_excluded": 202,
-    "public_repositories": 279
+    "public_forks_excluded": 204,
+    "public_repositories": 281
   },
   "source": "GitHub public REST repositories and GraphQL merged/open PR search",
   "upstream_pull_requests": {
@@ -668,7 +668,7 @@
       }
     ],
     "large_vendor_projects": 8,
-    "merged": 96,
+    "merged": 98,
     "merged_projects": 54,
     "open": 56,
     "open_projects": 53,
@@ -714,6 +714,11 @@
         "repository": "UKGovernmentBEIS/inspect_ai"
       },
       {
+        "last": "2026-12-11",
+        "merged": 8,
+        "repository": "eugeniughelbur/obsidian-second-brain"
+      },
+      {
         "last": "2026-12-10",
         "merged": 1,
         "repository": "tolkonepiu/best-of-mcp-servers"
@@ -727,11 +732,6 @@
         "last": "2026-12-03",
         "merged": 1,
         "repository": "silverstein/minutes"
-      },
-      {
-        "last": "2026-12-03",
-        "merged": 8,
-        "repository": "doobidoo/mcp-memory-service"
       }
     ]
   }
