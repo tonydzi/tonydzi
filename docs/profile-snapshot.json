@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-12",
+  "as_of_utc": "2026-12-13",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -47,7 +47,7 @@
       "description": "Claude Code and Codex marketplace: text-only agent skills and plugins by tonydzi",
       "fork": false,
       "name": "agent-plugins",
-      "pushed_at": "2026-12-12T00:17:14Z",
+      "pushed_at": "2026-12-13T00:17:58Z",
       "url": "https://github.com/tonydzi/agent-plugins"
     },
     {
@@ -87,7 +87,7 @@
       "description": "Tools that produce evidence about what an AI agent actually did — gates, attestation, output verification, benchmarks. Inclusion bar: name the artifact a human can inspect later.",
       "fork": false,
       "name": "awesome-verified-agents",
-      "pushed_at": "2026-12-12T01:43:58Z",
+      "pushed_at": "2026-12-12T18:49:40Z",
       "url": "https://github.com/tonydzi/awesome-verified-agents"
     },
     {
@@ -271,7 +271,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-12T04:23:55Z",
+      "pushed_at": "2026-12-13T08:17:58Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -543,7 +543,7 @@
       "description": "The Journey — a build-in-public book of a 60-day human+AI collaboration. Two voices (Tony & Mycroft), human + machine readable. Palo Alto AI Research Lab.",
       "fork": false,
       "name": "the-journey",
-      "pushed_at": "2026-12-11T05:33:09Z",
+      "pushed_at": "2026-12-13T05:34:16Z",
       "url": "https://github.com/tonydzi/the-journey"
     },
     {
@@ -560,7 +560,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-11T20:44:31Z",
+      "pushed_at": "2026-12-12T19:30:05Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -668,10 +668,10 @@
       }
     ],
     "large_vendor_projects": 8,
-    "merged": 98,
+    "merged": 99,
     "merged_projects": 54,
-    "open": 57,
-    "open_projects": 54,
+    "open": 55,
+    "open_projects": 52,
     "projects": [
       {
         "last": "2026-10-05",
@@ -714,6 +714,11 @@
         "repository": "UKGovernmentBEIS/inspect_ai"
       },
       {
+        "last": "2026-12-13",
+        "merged": 9,
+        "repository": "doobidoo/mcp-memory-service"
+      },
+      {
         "last": "2026-12-11",
         "merged": 8,
         "repository": "eugeniughelbur/obsidian-second-brain"
@@ -727,11 +732,6 @@
         "last": "2026-12-10",
         "merged": 1,
         "repository": "EverMind-AI/EverOS"
-      },
-      {
-        "last": "2026-12-03",
-        "merged": 1,
-        "repository": "silverstein/minutes"
       }
     ]
   }
