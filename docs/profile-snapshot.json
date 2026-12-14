@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-13",
+  "as_of_utc": "2026-12-14",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -271,7 +271,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-13T08:17:58Z",
+      "pushed_at": "2026-12-14T04:24:22Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -519,7 +519,7 @@
       "description": "Memory for Claude Code, Cursor and Codex over the markdown notes you already keep: an MCP server that follows your [[wikilinks]] as a graph. One SQLite file, no LLM API key, MIT. Works with Obsidian vaults.",
       "fork": false,
       "name": "sqlite-graph-memory",
-      "pushed_at": "2026-12-12T04:49:16Z",
+      "pushed_at": "2026-12-14T14:13:07Z",
       "url": "https://github.com/tonydzi/sqlite-graph-memory"
     },
     {
@@ -560,7 +560,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-12T19:30:05Z",
+      "pushed_at": "2026-12-13T18:58:56Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -576,7 +576,7 @@
       "description": "Catch fabricated RAG citations before they reach the user: a zero-token verbatim gate + a burden-of-proof judge, framework-agnostic.",
       "fork": false,
       "name": "verbatim-citation-gate",
-      "pushed_at": "2026-12-12T04:49:19Z",
+      "pushed_at": "2026-12-14T04:17:24Z",
       "url": "https://github.com/tonydzi/verbatim-citation-gate"
     },
     {
