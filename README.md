@@ -75,9 +75,9 @@ Measured 2026-12-01 UTC on the lab's own machines, mostly private infrastructure
 These are contributions to other owners' public repositories. Merged work, open proposals and closed submissions remain distinct in the [full contribution ledger](https://tonydzi.github.io/contributions/).
 
 <!-- PROFILE-ACTIVITY:START -->
-Live from the GitHub API, verified 2026-12-14 UTC. Own repositories and awesome-/registry-list entries are not counted.
+Live from the GitHub API, verified 2026-12-15 UTC. Own repositories and awesome-/registry-list entries are not counted.
 
-**99 pull requests merged into 54 upstream projects** (8 of them at large tech companies and labs) · **55 more open in review** across 52 projects · [full list with live status](https://tonydzi.github.io/contributions/)
+**101 pull requests merged into 56 upstream projects** (8 of them at large tech companies and labs) · **53 more open in review** across 50 projects · [full list with live status](https://tonydzi.github.io/contributions/)
 
 Merged, large vendors first:
 
@@ -89,10 +89,10 @@ Merged, large vendors first:
 - **QwenLM/qwen-code**: [4 merged](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-11-16.
 - **bytedance/deer-flow**: [1 merged](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-09-30.
 - **UKGovernmentBEIS/inspect\_ai**: [1 merged](https://github.com/UKGovernmentBEIS/inspect_ai/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-09-01.
+- **davila7/claude-code-templates**: [1 merged](https://github.com/davila7/claude-code-templates/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-15.
+- **rhesis-ai/rhesis**: [1 merged](https://github.com/rhesis-ai/rhesis/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-14.
 - **doobidoo/mcp-memory-service**: [9 merged](https://github.com/doobidoo/mcp-memory-service/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-13.
 - **eugeniughelbur/obsidian-second-brain**: [8 merged](https://github.com/eugeniughelbur/obsidian-second-brain/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-11.
-- **tolkonepiu/best-of-mcp-servers**: [1 merged](https://github.com/tolkonepiu/best-of-mcp-servers/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-10.
-- **EverMind-AI/EverOS**: [1 merged](https://github.com/EverMind-AI/EverOS/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-10.
 
 In review now:
 
@@ -101,7 +101,7 @@ In review now:
 - **openai/openai-cookbook**: [Add cookbook: check citation faithfulness in RAG with a zero-token gate](https://github.com/openai/openai-cookbook/pull/2880), opened 2026-07-24.
 - **QwenLM/qwen-code**: [fix\(serve\): treat an unreadable core count as no CPU signal in load admission](https://github.com/QwenLM/qwen-code/pull/18477), opened 2026-11-27.
 - **huggingface/cookbook**: [Add self-verifying search agent recipe](https://github.com/huggingface/cookbook/pull/366), opened 2026-07-24.
-- **davila7/claude-code-templates**: [Add red-first-review plugin \(external, pinned\)](https://github.com/davila7/claude-code-templates/pull/2045), opened 2026-12-12.
+- **EverMind-AI/EverOS**: [fix\(ingest\): reject lone surrogate in message\_ids with a 422](https://github.com/EverMind-AI/EverOS/pull/745), opened 2026-12-15.
 <!-- PROFILE-ACTIVITY:END -->
 
 ## Current research and experiments

@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-14",
+  "as_of_utc": "2026-12-15",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -39,7 +39,7 @@
       "description": "LEASH-8: an 8-domain control model for AI agents with delegated authority. Scorecard, approval-design checklist, plan-vs-authorize pattern. Patterns from a live production agent operation, sanitized. Free, MIT.",
       "fork": false,
       "name": "agent-leash",
-      "pushed_at": "2026-12-12T04:49:13Z",
+      "pushed_at": "2026-12-15T03:46:36Z",
       "url": "https://github.com/tonydzi/agent-leash"
     },
     {
@@ -271,7 +271,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-14T04:24:22Z",
+      "pushed_at": "2026-12-15T04:24:14Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -495,7 +495,7 @@
       "description": "Nobody reviews themselves - and one reviewer model is one blind spot. Fan every change out to several model FAMILIES at once: verdict contract, quorum by family, honest skips, and an exit code that refuses to go green on one vendor. Stdlib-only, MIT.",
       "fork": false,
       "name": "secondop-panel",
-      "pushed_at": "2026-12-12T04:49:30Z",
+      "pushed_at": "2026-12-15T20:20:13Z",
       "url": "https://github.com/tonydzi/secondop-panel"
     },
     {
@@ -519,7 +519,7 @@
       "description": "Memory for Claude Code, Cursor and Codex over the markdown notes you already keep: an MCP server that follows your [[wikilinks]] as a graph. One SQLite file, no LLM API key, MIT. Works with Obsidian vaults.",
       "fork": false,
       "name": "sqlite-graph-memory",
-      "pushed_at": "2026-12-14T14:13:07Z",
+      "pushed_at": "2026-12-15T03:43:21Z",
       "url": "https://github.com/tonydzi/sqlite-graph-memory"
     },
     {
@@ -543,7 +543,7 @@
       "description": "The Journey — a build-in-public book of a 60-day human+AI collaboration. Two voices (Tony & Mycroft), human + machine readable. Palo Alto AI Research Lab.",
       "fork": false,
       "name": "the-journey",
-      "pushed_at": "2026-12-13T05:34:16Z",
+      "pushed_at": "2026-12-15T05:32:59Z",
       "url": "https://github.com/tonydzi/the-journey"
     },
     {
@@ -560,7 +560,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-13T18:58:56Z",
+      "pushed_at": "2026-12-15T01:43:15Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -568,7 +568,7 @@
       "description": "Semantic recall over a folder of markdown notes as a local HTTP + MCP memory backend for coding agents; pluggable stores: numpy, sqlite-vec, LanceDB, Qdrant, pgvector, chDB",
       "fork": false,
       "name": "vault-recall",
-      "pushed_at": "2026-12-11T05:29:47Z",
+      "pushed_at": "2026-12-15T20:18:57Z",
       "url": "https://github.com/tonydzi/vault-recall"
     },
     {
@@ -661,17 +661,17 @@
         "url": "https://github.com/huggingface/cookbook/pull/366"
       },
       {
-        "created_at": "2026-12-12T01:47:00Z",
-        "repository": "davila7/claude-code-templates",
-        "title": "Add red-first-review plugin (external, pinned)",
-        "url": "https://github.com/davila7/claude-code-templates/pull/2045"
+        "created_at": "2026-12-15T20:31:21Z",
+        "repository": "EverMind-AI/EverOS",
+        "title": "fix(ingest): reject lone surrogate in message_ids with a 422",
+        "url": "https://github.com/EverMind-AI/EverOS/pull/745"
       }
     ],
     "large_vendor_projects": 8,
-    "merged": 99,
-    "merged_projects": 54,
-    "open": 55,
-    "open_projects": 52,
+    "merged": 101,
+    "merged_projects": 56,
+    "open": 53,
+    "open_projects": 50,
     "projects": [
       {
         "last": "2026-10-05",
@@ -714,6 +714,16 @@
         "repository": "UKGovernmentBEIS/inspect_ai"
       },
       {
+        "last": "2026-12-15",
+        "merged": 1,
+        "repository": "davila7/claude-code-templates"
+      },
+      {
+        "last": "2026-12-14",
+        "merged": 1,
+        "repository": "rhesis-ai/rhesis"
+      },
+      {
         "last": "2026-12-13",
         "merged": 9,
         "repository": "doobidoo/mcp-memory-service"
@@ -722,16 +732,6 @@
         "last": "2026-12-11",
         "merged": 8,
         "repository": "eugeniughelbur/obsidian-second-brain"
-      },
-      {
-        "last": "2026-12-10",
-        "merged": 1,
-        "repository": "tolkonepiu/best-of-mcp-servers"
-      },
-      {
-        "last": "2026-12-10",
-        "merged": 1,
-        "repository": "EverMind-AI/EverOS"
       }
     ]
   }
