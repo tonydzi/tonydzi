@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-16",
+  "as_of_utc": "2026-12-17",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -47,7 +47,7 @@
       "description": "Claude Code and Codex marketplace: text-only agent skills and plugins by tonydzi",
       "fork": false,
       "name": "agent-plugins",
-      "pushed_at": "2026-12-16T00:15:33Z",
+      "pushed_at": "2026-12-17T00:16:21Z",
       "url": "https://github.com/tonydzi/agent-plugins"
     },
     {
@@ -79,7 +79,7 @@
       "description": "A tough AI partner persona that argues with you instead of flattering you. Claude Code skill + plugin, with a run journal that shows which character mechanisms never fired.",
       "fork": false,
       "name": "anti-sycophancy-persona",
-      "pushed_at": "2026-12-07T01:36:19Z",
+      "pushed_at": "2026-12-17T01:43:23Z",
       "url": "https://github.com/tonydzi/anti-sycophancy-persona"
     },
     {
@@ -87,7 +87,7 @@
       "description": "Tools that produce evidence about what an AI agent actually did — gates, attestation, output verification, benchmarks. Inclusion bar: name the artifact a human can inspect later.",
       "fork": false,
       "name": "awesome-verified-agents",
-      "pushed_at": "2026-12-12T18:49:40Z",
+      "pushed_at": "2026-12-16T14:37:31Z",
       "url": "https://github.com/tonydzi/awesome-verified-agents"
     },
     {
@@ -271,7 +271,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-16T04:24:25Z",
+      "pushed_at": "2026-12-17T08:09:29Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -321,6 +321,14 @@
       "name": "hot-session-search",
       "pushed_at": "2026-12-11T01:46:13Z",
       "url": "https://github.com/tonydzi/hot-session-search"
+    },
+    {
+      "archived": false,
+      "description": "Plug-and-play job application kit for AI agents: find, shortlist, tailor CV, 7-second recruiter skim, ATS check, submit, track. MIT.",
+      "fork": false,
+      "name": "job-apply-kit",
+      "pushed_at": "2026-12-17T08:33:03Z",
+      "url": "https://github.com/tonydzi/job-apply-kit"
     },
     {
       "archived": false,
@@ -423,7 +431,7 @@
       "description": "Palo Alto AI Lab: five fixed-scope AI agent solutions, plain text. Web: palo-alto.ai/solutions",
       "fork": false,
       "name": "palo-alto-solutions",
-      "pushed_at": "2026-12-04T15:35:30Z",
+      "pushed_at": "2026-12-17T01:33:08Z",
       "url": "https://github.com/tonydzi/palo-alto-solutions"
     },
     {
@@ -431,7 +439,7 @@
       "description": "One persona, one frozen memory, N models: how much of an agent's character survives a model swap? Harness + blind multi-lens judge panel + cross-vendor rank control + contamination probe. Results included: 7 models, spread 4.80 -> 2.20.",
       "fork": false,
       "name": "persona-portability-benchmark",
-      "pushed_at": "2026-12-04T08:28:57Z",
+      "pushed_at": "2026-12-17T01:43:19Z",
       "url": "https://github.com/tonydzi/persona-portability-benchmark"
     },
     {
@@ -543,7 +551,7 @@
       "description": "The Journey — a build-in-public book of a 60-day human+AI collaboration. Two voices (Tony & Mycroft), human + machine readable. Palo Alto AI Research Lab.",
       "fork": false,
       "name": "the-journey",
-      "pushed_at": "2026-12-15T05:32:59Z",
+      "pushed_at": "2026-12-17T05:34:08Z",
       "url": "https://github.com/tonydzi/the-journey"
     },
     {
@@ -560,7 +568,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-16T00:14:09Z",
+      "pushed_at": "2026-12-16T15:18:12Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -623,9 +631,9 @@
   "schema": "public-profile-snapshot/v1",
   "scope": {
     "own_archived": 0,
-    "own_public_non_fork": 77,
+    "own_public_non_fork": 78,
     "public_forks_excluded": 209,
-    "public_repositories": 286
+    "public_repositories": 287
   },
   "source": "GitHub public REST repositories and GraphQL merged/open PR search",
   "upstream_pull_requests": {
@@ -661,16 +669,16 @@
         "url": "https://github.com/huggingface/cookbook/pull/366"
       },
       {
-        "created_at": "2026-12-16T09:13:34Z",
-        "repository": "rhesis-ai/rhesis",
-        "title": "fix(sdk): honour RHESIS_DISABLE_CONTENT_CAPTURE in LangChain/LangGraph and SDK agents",
-        "url": "https://github.com/rhesis-ai/rhesis/pull/3518"
+        "created_at": "2026-12-17T08:40:18Z",
+        "repository": "spikezz/intent-aligner",
+        "title": "Parse newer Claude Code sessions: skip unknown record types, strip system reminders",
+        "url": "https://github.com/spikezz/intent-aligner/pull/2"
       }
     ],
     "large_vendor_projects": 8,
     "merged": 103,
     "merged_projects": 57,
-    "open": 54,
+    "open": 55,
     "open_projects": 51,
     "projects": [
       {
