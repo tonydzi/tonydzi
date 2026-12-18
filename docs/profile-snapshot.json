@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-17",
+  "as_of_utc": "2026-12-18",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -215,7 +215,7 @@
       "description": "C(H+A)RM build diary — a CRM for Human & Agent collaboration, built in public with Claude Code. Framework: github.com/tonydzi/charm-os. English diary, longreads & reusable artifacts. RU: Telegram @ClawRus.",
       "fork": false,
       "name": "clawrush",
-      "pushed_at": "2026-12-10T22:34:31Z",
+      "pushed_at": "2026-12-17T11:42:52Z",
       "url": "https://github.com/tonydzi/clawrush"
     },
     {
@@ -271,7 +271,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-17T08:09:29Z",
+      "pushed_at": "2026-12-18T08:15:12Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -568,7 +568,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-16T15:18:12Z",
+      "pushed_at": "2026-12-17T10:54:27Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -632,8 +632,8 @@
   "scope": {
     "own_archived": 0,
     "own_public_non_fork": 78,
-    "public_forks_excluded": 209,
-    "public_repositories": 287
+    "public_forks_excluded": 210,
+    "public_repositories": 288
   },
   "source": "GitHub public REST repositories and GraphQL merged/open PR search",
   "upstream_pull_requests": {
@@ -669,17 +669,17 @@
         "url": "https://github.com/huggingface/cookbook/pull/366"
       },
       {
-        "created_at": "2026-12-17T08:40:18Z",
-        "repository": "spikezz/intent-aligner",
-        "title": "Parse newer Claude Code sessions: skip unknown record types, strip system reminders",
-        "url": "https://github.com/spikezz/intent-aligner/pull/2"
+        "created_at": "2026-12-18T01:48:48Z",
+        "repository": "NousResearch/hermes-agent",
+        "title": "feat(plugin-catalog): add pr-queue-check plugin",
+        "url": "https://github.com/NousResearch/hermes-agent/pull/172226"
       }
     ],
     "large_vendor_projects": 8,
     "merged": 103,
     "merged_projects": 57,
-    "open": 55,
-    "open_projects": 51,
+    "open": 56,
+    "open_projects": 52,
     "projects": [
       {
         "last": "2026-10-05",
