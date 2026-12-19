@@ -142,11 +142,11 @@ The DOI links identify the individual research records; earlier versions remain 
 [Clawrush](https://github.com/tonydzi/clawrush) records what was built, what broke and what was learned. The feed below updates automatically. [The Journey](https://github.com/tonydzi/the-journey) is the longer build-in-public book, with human-readable chapters and a machine-readable edition.
 
 <!-- BLOG-POST-LIST:START -->
-- [Giving 11 model configurations our link graph: no gain on facts, and 46 wrong answers about links went to 0](https://github.com/tonydzi/clawrush/blob/main/longreads/graph-agent-answers-11-configs-2026-12-08.md) &nbsp;<sub>Dec 9, 2026</sub>
-- [Will AI Break Bitcoin&#39;s Key? The Rumor, the Math, and What to Do](https://github.com/tonydzi/clawrush/blob/main/longreads/will-ai-break-bitcoins-key-ecc-rumor.md) &nbsp;<sub>Dec 8, 2026</sub>
-- [100 sites from our own browser history: headless Chrome setups passed the first page far less often than Firefox-based ones](https://github.com/tonydzi/clawrush/blob/main/longreads/walls-at-scale-2026-12-03.md) &nbsp;<sub>Dec 3, 2026</sub>
-- [Checking the checker: auditing our own Browserbase eval, and what it could and could not prove](https://github.com/tonydzi/clawrush/blob/main/longreads/checking-the-checker-browserbase-eval-2026-12-03.md) &nbsp;<sub>Dec 3, 2026</sub>
-- [Exploratory Audit of a 10-Snippet Multi-LLM Code Review Gate Across 14 Provider Configs &lpar;420 Cells&rpar;](https://github.com/tonydzi/clawrush/blob/main/longreads/multi-llm-code-review-effort-gate-2026-12-02.md) &nbsp;<sub>Dec 2, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [&quot;Model 8 Is Locked Away&quot;: Checking a Viral Anthropic Rumor Claim by Claim](https://github.com/tonydzi/clawrush/blob/main/longreads/model-8-rumor-check-anthropic-2026-12-11.md) &nbsp;<sub>Dec 19, 2026</sub>
+- [We Removed the &quot;Be Extra Careful&quot; Crutches From Our Prompts: 1,000 Tickets, 7 Models](https://github.com/tonydzi/clawrush/blob/main/longreads/prompt-crutches-1000-tickets-7-models-2026-12-15.md) &nbsp;<sub>Dec 19, 2026</sub>
+- [Does a graph help an agent remember its own sessions? 1,034 questions on our last 1,000 Claude Code sessions](https://github.com/tonydzi/clawrush/blob/main/longreads/graph-rag-1000-sessions-2026-12-18.md) &nbsp;<sub>Dec 19, 2026</sub>
+- [Is it the time of graph RAG? 912 questions on our own notes, 9 models, and five deep-research reports](https://github.com/tonydzi/clawrush/blob/main/longreads/graph-rag-912-questions-and-landscape-2026-12-18.md) &nbsp;<sub>Dec 18, 2026</sub>
+- [Giving 11 model configurations our link graph: no gain on facts, and 46 wrong answers about links went to 0](https://github.com/tonydzi/clawrush/blob/main/longreads/graph-agent-answers-11-configs-2026-12-08.md) &nbsp;<sub>Dec 9, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 ## Working approach
 
