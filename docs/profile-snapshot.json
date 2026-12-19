@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-18",
+  "as_of_utc": "2026-12-19",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -47,7 +47,7 @@
       "description": "Claude Code and Codex marketplace: text-only agent skills and plugins by tonydzi",
       "fork": false,
       "name": "agent-plugins",
-      "pushed_at": "2026-12-17T00:16:21Z",
+      "pushed_at": "2026-12-19T00:15:24Z",
       "url": "https://github.com/tonydzi/agent-plugins"
     },
     {
@@ -63,7 +63,7 @@
       "description": "Why parallel Claude Code, Codex, Cursor and Antigravity sessions make your machine crawl: per-session MCP copies, orphaned helpers, broad searches, and what actually helps",
       "fork": false,
       "name": "agent-slowdown",
-      "pushed_at": "2026-12-11T01:50:14Z",
+      "pushed_at": "2026-12-19T04:52:15Z",
       "url": "https://github.com/tonydzi/agent-slowdown"
     },
     {
@@ -215,7 +215,7 @@
       "description": "C(H+A)RM build diary — a CRM for Human & Agent collaboration, built in public with Claude Code. Framework: github.com/tonydzi/charm-os. English diary, longreads & reusable artifacts. RU: Telegram @ClawRus.",
       "fork": false,
       "name": "clawrush",
-      "pushed_at": "2026-12-17T11:42:52Z",
+      "pushed_at": "2026-12-19T08:14:19Z",
       "url": "https://github.com/tonydzi/clawrush"
     },
     {
@@ -271,7 +271,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-18T08:15:12Z",
+      "pushed_at": "2026-12-19T08:11:00Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -327,7 +327,7 @@
       "description": "Plug-and-play job application kit for AI agents: find, shortlist, tailor CV, 7-second recruiter skim, ATS check, submit, track. MIT.",
       "fork": false,
       "name": "job-apply-kit",
-      "pushed_at": "2026-12-17T08:33:03Z",
+      "pushed_at": "2026-12-19T01:34:29Z",
       "url": "https://github.com/tonydzi/job-apply-kit"
     },
     {
@@ -383,7 +383,7 @@
       "description": "One shared MCP daemon per machine instead of a stdio copy in every agent session: recipe, autostart templates for Windows/macOS/Linux, a watchdog that will not blind your live sessions, and the measurements to prove it",
       "fork": false,
       "name": "mcp-daemon-diet",
-      "pushed_at": "2026-12-04T08:29:04Z",
+      "pushed_at": "2026-12-19T04:52:10Z",
       "url": "https://github.com/tonydzi/mcp-daemon-diet"
     },
     {
@@ -399,7 +399,7 @@
       "description": "Quick code-graded eval of every LLM you can reach: Claude, Codex, Cursor, Gemini, DeepSeek, Kimi, Qwen, GLM, Grok. Paste one prompt to your agent.",
       "fork": false,
       "name": "model-eval-kit",
-      "pushed_at": "2026-12-04T08:34:08Z",
+      "pushed_at": "2026-12-19T03:46:40Z",
       "url": "https://github.com/tonydzi/model-eval-kit"
     },
     {
@@ -495,7 +495,7 @@
       "description": "A second brain for Claude Code and Codex that keeps receipts, following Karpathy's LLM Wiki pattern: the agent keeps your markdown vault. Skills as a plugin marketplace, opt-in memory over MCP, vault templates, a CRM engine. MIT.",
       "fork": false,
       "name": "second-brain-starter-kit",
-      "pushed_at": "2026-12-12T04:49:24Z",
+      "pushed_at": "2026-12-19T01:49:49Z",
       "url": "https://github.com/tonydzi/second-brain-starter-kit"
     },
     {
@@ -521,6 +521,14 @@
       "name": "skill-transplant",
       "pushed_at": "2026-12-09T19:21:24Z",
       "url": "https://github.com/tonydzi/skill-transplant"
+    },
+    {
+      "archived": false,
+      "description": "Does an AI-control monitor still catch a scheming agent when it only sees the agent memory? Inspect extension of SLEIGHT-Bench (pilot).",
+      "fork": false,
+      "name": "sleight-memory",
+      "pushed_at": "2026-12-19T08:01:05Z",
+      "url": "https://github.com/tonydzi/sleight-memory"
     },
     {
       "archived": false,
@@ -551,7 +559,7 @@
       "description": "The Journey — a build-in-public book of a 60-day human+AI collaboration. Two voices (Tony & Mycroft), human + machine readable. Palo Alto AI Research Lab.",
       "fork": false,
       "name": "the-journey",
-      "pushed_at": "2026-12-17T05:34:08Z",
+      "pushed_at": "2026-12-19T05:34:42Z",
       "url": "https://github.com/tonydzi/the-journey"
     },
     {
@@ -568,7 +576,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-17T10:54:27Z",
+      "pushed_at": "2026-12-18T10:28:36Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -631,9 +639,9 @@
   "schema": "public-profile-snapshot/v1",
   "scope": {
     "own_archived": 0,
-    "own_public_non_fork": 78,
-    "public_forks_excluded": 210,
-    "public_repositories": 288
+    "own_public_non_fork": 79,
+    "public_forks_excluded": 212,
+    "public_repositories": 291
   },
   "source": "GitHub public REST repositories and GraphQL merged/open PR search",
   "upstream_pull_requests": {
