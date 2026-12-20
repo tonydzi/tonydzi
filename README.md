@@ -21,7 +21,7 @@ The work here asks a practical question: **what evidence shows that an AI agent 
 
 ## START HERE
 
-Lost among the repositories? Of the 200+ public ones, about 150 are working forks used to send fixes to other projects. Our own work is a short list. Read in this order:
+Lost among the repositories? Of the 300+ public ones, about 210 are working forks used to send fixes to other projects. Our own work is a short list. Read in this order:
 
 1. [second-brain-starter-kit](https://github.com/tonydzi/second-brain-starter-kit): the entry point, a second brain for a coding agent that keeps receipts.
 2. [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory): the memory it runs on.
@@ -51,8 +51,12 @@ Everything else is a smaller tool or an experiment, listed in the [catalog](docs
 
 ## Selected upstream fixes
 
-**November 2026 so far:** 17 pull requests merged into 12 upstream projects, and [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) shipped four releases (v0.3.5 to v0.3.8) on PyPI and became installable as a Claude Code plugin.
+**December 2026 so far:** 11 pull requests merged into 6 upstream projects, and [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) shipped two releases (v0.3.10 and v0.3.11).
 
+- [Rhesis #3499](https://github.com/rhesis-ai/rhesis/pull/3499) and [#3518](https://github.com/rhesis-ai/rhesis/pull/3518): the content-capture opt-out now covers the SDK decorators, LangChain/LangGraph and SDK agents. Merged 14 and 19 December 2026.
+- [MCP Memory Service #2148](https://github.com/doobidoo/mcp-memory-service/pull/2148) and [#2234](https://github.com/doobidoo/mcp-memory-service/pull/2234): a hybrid hub stops pulling back its own forwarded changes; a search that cannot run now raises an error. Merged 3 and 13 December 2026.
+- [EverOS #745](https://github.com/EverMind-AI/EverOS/pull/745): a message with a lone UTF-16 surrogate is now rejected with a 422. Merged 16 December 2026.
+- [EverOS #704](https://github.com/EverMind-AI/EverOS/pull/704): documentation fix that puts real CLI commands into the Windows WSL walkthrough. Merged 10 December 2026.
 - [Google ADK for Go #1299](https://github.com/google/adk-go/pull/1299): workflow node references now go through the same `config_path` containment check as agent references, so a workflow config can no longer load and instantiate a node from anywhere on the filesystem. Merged 10 November 2026.
 - [Qwen Code #13312](https://github.com/QwenLM/qwen-code/pull/13312) and [#14855](https://github.com/QwenLM/qwen-code/pull/14855): name the capped MCP server timeout in read-timeout warnings; characterize leader delivery and terminal state per host class in tests. Merged 8 and 16 November 2026.
 - [MCP Memory Service #1913](https://github.com/doobidoo/mcp-memory-service/pull/1913), [#1924](https://github.com/doobidoo/mcp-memory-service/pull/1924), [#1923](https://github.com/doobidoo/mcp-memory-service/pull/1923): a three-part series that keeps each memory in its own store on the Cloudflare and hybrid backends, so a per-store credential cannot read another store. Plan agreed with the maintainer first; merged 8 to 10 November 2026.
@@ -62,7 +66,6 @@ Everything else is a smaller tool or an experiment, listed in the [catalog](docs
 - [Google Chrome DevTools MCP #2852](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/2852): documentation fix for which extension tools are available from the CLI. Merged 20 October 2026.
 - [NVIDIA SkillSpector #807](https://github.com/NVIDIA/SkillSpector/pull/807): documentation fix for broken source links in the LLM analyzer docs. Merged 14 October 2026.
 - [UK AISI Inspect #4769](https://github.com/UKGovernmentBEIS/inspect_ai/pull/4769): decide a grader panel by strict majority rather than mode. Merged 1 September 2026.
-- [Obsidian Second Brain #377](https://github.com/eugeniughelbur/obsidian-second-brain/pull/377): flag a source that calls itself unverified but has no source-quality field. Merged 28 October 2026.
 
 ## Code volume
 
