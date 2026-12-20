@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-19",
+  "as_of_utc": "2026-12-20",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -47,7 +47,7 @@
       "description": "Claude Code and Codex marketplace: text-only agent skills and plugins by tonydzi",
       "fork": false,
       "name": "agent-plugins",
-      "pushed_at": "2026-12-19T00:15:24Z",
+      "pushed_at": "2026-12-20T00:14:27Z",
       "url": "https://github.com/tonydzi/agent-plugins"
     },
     {
@@ -65,6 +65,14 @@
       "name": "agent-slowdown",
       "pushed_at": "2026-12-19T04:52:15Z",
       "url": "https://github.com/tonydzi/agent-slowdown"
+    },
+    {
+      "archived": false,
+      "description": "AI second brain for Obsidian: point it at your vault and Claude Code, Codex or Cursor can recall notes by meaning and by [[wikilinks]]. Local, MIT.",
+      "fork": false,
+      "name": "ai-second-brain-for-obsidian",
+      "pushed_at": "2026-12-19T17:58:29Z",
+      "url": "https://github.com/tonydzi/ai-second-brain-for-obsidian"
     },
     {
       "archived": false,
@@ -140,6 +148,14 @@
     },
     {
       "archived": false,
+      "description": "Persistent memory for Claude Code from the Obsidian notes you already keep. MCP server, follows [[wikilinks]], local SQLite, no API key.",
+      "fork": false,
+      "name": "claude-code-obsidian-memory",
+      "pushed_at": "2026-12-19T17:57:26Z",
+      "url": "https://github.com/tonydzi/claude-code-obsidian-memory"
+    },
+    {
+      "archived": false,
       "description": "Five one-page Claude Code workflows for small-business teams, written for Approved Claude SMB Trainer cohorts to teach: memory between sessions, follow-up after a call, leads from the camera roll, session retro, approval gate in a messenger. Sanitized from a live system. MIT.",
       "fork": false,
       "name": "claude-code-workflows-for-smb",
@@ -169,6 +185,14 @@
       "name": "claude-mac-patrol",
       "pushed_at": "2026-11-14T04:58:28Z",
       "url": "https://github.com/tonydzi/claude-mac-patrol"
+    },
+    {
+      "archived": false,
+      "description": "Claude memory for Obsidian: an MCP server so Claude (Code, Desktop) and Codex recall your notes and follow their links. Local SQLite, no API key, MIT.",
+      "fork": false,
+      "name": "claude-memory-obsidian",
+      "pushed_at": "2026-12-19T17:59:34Z",
+      "url": "https://github.com/tonydzi/claude-memory-obsidian"
     },
     {
       "archived": false,
@@ -271,7 +295,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-19T08:11:00Z",
+      "pushed_at": "2026-12-20T08:06:42Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -412,6 +436,54 @@
     },
     {
       "archived": false,
+      "description": "Agent memory for your Obsidian vault: an MCP server that follows your [[wikilinks]] as a graph. One SQLite file, no LLM API key, MIT.",
+      "fork": false,
+      "name": "obsidian-agent-memory-mcp",
+      "pushed_at": "2026-12-19T17:56:22Z",
+      "url": "https://github.com/tonydzi/obsidian-agent-memory-mcp"
+    },
+    {
+      "archived": false,
+      "description": "Memory layer for an AI cofounder or assistant running on your Obsidian vault: it recalls past decisions and follows [[wikilinks]]. MCP, local SQLite, MIT.",
+      "fork": false,
+      "name": "obsidian-ai-cofounder",
+      "pushed_at": "2026-12-19T17:58:51Z",
+      "url": "https://github.com/tonydzi/obsidian-ai-cofounder"
+    },
+    {
+      "archived": false,
+      "description": "Obsidian brain as an MCP server: local index over your vault, plain search and link-following side by side. No account, no API key, MIT.",
+      "fork": false,
+      "name": "obsidian-brain-mcp",
+      "pushed_at": "2026-12-19T17:58:08Z",
+      "url": "https://github.com/tonydzi/obsidian-brain-mcp"
+    },
+    {
+      "archived": false,
+      "description": "Karpathy-style LLM wiki on your Obsidian notes, served over MCP to Claude Code, Codex and Cursor. Follows [[wikilinks]], one SQLite file, no API key.",
+      "fork": false,
+      "name": "obsidian-llm-wiki-mcp",
+      "pushed_at": "2026-12-19T17:56:43Z",
+      "url": "https://github.com/tonydzi/obsidian-llm-wiki-mcp"
+    },
+    {
+      "archived": false,
+      "description": "Obsidian MCP memory server for Claude Code, Cursor and Codex: finds the closest notes and follows your [[wikilinks]]. Local SQLite index, no API key.",
+      "fork": false,
+      "name": "obsidian-mcp-memory-server",
+      "pushed_at": "2026-12-19T17:57:05Z",
+      "url": "https://github.com/tonydzi/obsidian-mcp-memory-server"
+    },
+    {
+      "archived": false,
+      "description": "Second brain for Obsidian over MCP: Claude Code, Codex and Cursor look up your notes and follow the links between them. One SQLite file, MIT.",
+      "fork": false,
+      "name": "obsidian-second-brain-mcp",
+      "pushed_at": "2026-12-19T17:57:47Z",
+      "url": "https://github.com/tonydzi/obsidian-second-brain-mcp"
+    },
+    {
+      "archived": false,
       "description": "Open up your internal work without leaking it: substitute personal data with plausible fakes of the same shape (not <REDACTED>), then gate the WHOLE tree before the push. Stdlib-only, with the eleven traps it cost us.",
       "fork": false,
       "name": "oss-publish",
@@ -489,6 +561,14 @@
       "name": "relate-vault-memory",
       "pushed_at": "2026-12-09T20:59:00Z",
       "url": "https://github.com/tonydzi/relate-vault-memory"
+    },
+    {
+      "archived": false,
+      "description": "Graph memory for your second brain: the graph comes from your own [[wikilinks]], no LLM builds it. MCP server for Claude Code, Codex, Cursor. SQLite, MIT.",
+      "fork": false,
+      "name": "second-brain-graph-memory",
+      "pushed_at": "2026-12-19T17:59:13Z",
+      "url": "https://github.com/tonydzi/second-brain-graph-memory"
     },
     {
       "archived": false,
@@ -576,7 +656,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-18T10:28:36Z",
+      "pushed_at": "2026-12-20T05:32:05Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -639,9 +719,9 @@
   "schema": "public-profile-snapshot/v1",
   "scope": {
     "own_archived": 0,
-    "own_public_non_fork": 79,
+    "own_public_non_fork": 89,
     "public_forks_excluded": 212,
-    "public_repositories": 291
+    "public_repositories": 301
   },
   "source": "GitHub public REST repositories and GraphQL merged/open PR search",
   "upstream_pull_requests": {
@@ -677,17 +757,17 @@
         "url": "https://github.com/huggingface/cookbook/pull/366"
       },
       {
-        "created_at": "2026-12-18T01:48:48Z",
-        "repository": "NousResearch/hermes-agent",
-        "title": "feat(plugin-catalog): add pr-queue-check plugin",
-        "url": "https://github.com/NousResearch/hermes-agent/pull/172226"
+        "created_at": "2026-12-17T08:40:18Z",
+        "repository": "spikezz/intent-aligner",
+        "title": "Parse newer Claude Code sessions: skip unknown record types, strip system reminders",
+        "url": "https://github.com/spikezz/intent-aligner/pull/2"
       }
     ],
     "large_vendor_projects": 8,
-    "merged": 103,
-    "merged_projects": 57,
-    "open": 56,
-    "open_projects": 52,
+    "merged": 106,
+    "merged_projects": 59,
+    "open": 53,
+    "open_projects": 50,
     "projects": [
       {
         "last": "2026-10-05",
@@ -730,24 +810,24 @@
         "repository": "UKGovernmentBEIS/inspect_ai"
       },
       {
+        "last": "2026-12-19",
+        "merged": 1,
+        "repository": "spikezz/intent-aligner"
+      },
+      {
+        "last": "2026-12-19",
+        "merged": 2,
+        "repository": "rhesis-ai/rhesis"
+      },
+      {
+        "last": "2026-12-19",
+        "merged": 1,
+        "repository": "NousResearch/hermes-agent"
+      },
+      {
         "last": "2026-12-16",
         "merged": 2,
         "repository": "EverMind-AI/EverOS"
-      },
-      {
-        "last": "2026-12-16",
-        "merged": 1,
-        "repository": "davepoon/buildwithclaude"
-      },
-      {
-        "last": "2026-12-15",
-        "merged": 1,
-        "repository": "davila7/claude-code-templates"
-      },
-      {
-        "last": "2026-12-14",
-        "merged": 1,
-        "repository": "rhesis-ai/rhesis"
       }
     ]
   }
