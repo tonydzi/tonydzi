@@ -78,9 +78,9 @@ Measured 2026-12-01 UTC on the lab's own machines, mostly private infrastructure
 These are contributions to other owners' public repositories. Merged work, open proposals and closed submissions remain distinct in the [full contribution ledger](https://tonydzi.github.io/contributions/).
 
 <!-- PROFILE-ACTIVITY:START -->
-Live from the GitHub API, verified 2026-12-20 UTC. Own repositories and awesome-/registry-list entries are not counted.
+Live from the GitHub API, verified 2026-12-21 UTC. Own repositories and awesome-/registry-list entries are not counted.
 
-**106 pull requests merged into 59 upstream projects** (8 of them at large tech companies and labs) · **53 more open in review** across 50 projects · [full list with live status](https://tonydzi.github.io/contributions/)
+**107 pull requests merged into 60 upstream projects** (8 of them at large tech companies and labs) · **54 more open in review** across 51 projects · [full list with live status](https://tonydzi.github.io/contributions/)
 
 Merged, large vendors first:
 
@@ -92,10 +92,10 @@ Merged, large vendors first:
 - **QwenLM/qwen-code**: [4 merged](https://github.com/QwenLM/qwen-code/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-11-16.
 - **bytedance/deer-flow**: [1 merged](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-09-30.
 - **UKGovernmentBEIS/inspect\_ai**: [1 merged](https://github.com/UKGovernmentBEIS/inspect_ai/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-09-01.
+- **shuxiachai/academic-commercialization-agent**: [1 merged](https://github.com/shuxiachai/academic-commercialization-agent/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-20.
 - **spikezz/intent-aligner**: [1 merged](https://github.com/spikezz/intent-aligner/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-19.
 - **rhesis-ai/rhesis**: [2 merged](https://github.com/rhesis-ai/rhesis/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-19.
 - **NousResearch/hermes-agent**: [1 merged](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-19.
-- **EverMind-AI/EverOS**: [2 merged](https://github.com/EverMind-AI/EverOS/pulls?q=is%3Apr+is%3Amerged+author%3Atonydzi), last 2026-12-16.
 
 In review now:
 
@@ -104,7 +104,7 @@ In review now:
 - **openai/openai-cookbook**: [Add cookbook: check citation faithfulness in RAG with a zero-token gate](https://github.com/openai/openai-cookbook/pull/2880), opened 2026-07-24.
 - **QwenLM/qwen-code**: [fix\(serve\): treat an unreadable core count as no CPU signal in load admission](https://github.com/QwenLM/qwen-code/pull/18477), opened 2026-11-27.
 - **huggingface/cookbook**: [Add self-verifying search agent recipe](https://github.com/huggingface/cookbook/pull/366), opened 2026-07-24.
-- **spikezz/intent-aligner**: [Parse newer Claude Code sessions: skip unknown record types, strip system reminders](https://github.com/spikezz/intent-aligner/pull/2), opened 2026-12-17.
+- **dapr/dapr-agents**: [docs\(examples\): fix 03-llm-based-workflows README \(missing helper, wrong paths\) and use envRef](https://github.com/dapr/dapr-agents/pull/1033), opened 2026-12-21.
 <!-- PROFILE-ACTIVITY:END -->
 
 ## Current research and experiments

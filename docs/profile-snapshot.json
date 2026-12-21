@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-20",
+  "as_of_utc": "2026-12-21",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -95,7 +95,7 @@
       "description": "Tools that produce evidence about what an AI agent actually did — gates, attestation, output verification, benchmarks. Inclusion bar: name the artifact a human can inspect later.",
       "fork": false,
       "name": "awesome-verified-agents",
-      "pushed_at": "2026-12-16T14:37:31Z",
+      "pushed_at": "2026-12-20T16:44:35Z",
       "url": "https://github.com/tonydzi/awesome-verified-agents"
     },
     {
@@ -223,7 +223,7 @@
       "description": "Run AI agents across machines without state drift: consensus protocol (propose/counter/accept/commit), dual-rail message bus, ACK discipline, self-healing sync. Formerly claude-consensus. Free, MIT.",
       "fork": false,
       "name": "claw-consensus",
-      "pushed_at": "2026-12-16T02:00:45Z",
+      "pushed_at": "2026-12-20T10:44:45Z",
       "url": "https://github.com/tonydzi/claw-consensus"
     },
     {
@@ -239,7 +239,7 @@
       "description": "C(H+A)RM build diary — a CRM for Human & Agent collaboration, built in public with Claude Code. Framework: github.com/tonydzi/charm-os. English diary, longreads & reusable artifacts. RU: Telegram @ClawRus.",
       "fork": false,
       "name": "clawrush",
-      "pushed_at": "2026-12-19T08:14:19Z",
+      "pushed_at": "2026-12-20T10:45:29Z",
       "url": "https://github.com/tonydzi/clawrush"
     },
     {
@@ -295,7 +295,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-20T08:06:42Z",
+      "pushed_at": "2026-12-21T04:26:06Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -423,7 +423,7 @@
       "description": "Quick code-graded eval of every LLM you can reach: Claude, Codex, Cursor, Gemini, DeepSeek, Kimi, Qwen, GLM, Grok. Paste one prompt to your agent.",
       "fork": false,
       "name": "model-eval-kit",
-      "pushed_at": "2026-12-19T03:46:40Z",
+      "pushed_at": "2026-12-20T11:02:43Z",
       "url": "https://github.com/tonydzi/model-eval-kit"
     },
     {
@@ -583,7 +583,7 @@
       "description": "Nobody reviews themselves - and one reviewer model is one blind spot. Fan every change out to several model FAMILIES at once: verdict contract, quorum by family, honest skips, and an exit code that refuses to go green on one vendor. Stdlib-only, MIT.",
       "fork": false,
       "name": "secondop-panel",
-      "pushed_at": "2026-12-15T20:20:13Z",
+      "pushed_at": "2026-12-20T10:44:44Z",
       "url": "https://github.com/tonydzi/secondop-panel"
     },
     {
@@ -612,10 +612,10 @@
     },
     {
       "archived": false,
-      "description": "Memory for Claude Code, Cursor and Codex over the markdown notes you already keep: an MCP server that follows your [[wikilinks]] as a graph. One SQLite file, no LLM API key, MIT. Works with Obsidian vaults.",
+      "description": "Memory for Claude Code, Cursor and Codex over the markdown notes you already keep: an MCP server that follows your [[wikilinks]] as a graph. Local index files, no LLM API key, MIT. Works with Obsidian vaults.",
       "fork": false,
       "name": "sqlite-graph-memory",
-      "pushed_at": "2026-12-15T03:43:21Z",
+      "pushed_at": "2026-12-20T15:47:46Z",
       "url": "https://github.com/tonydzi/sqlite-graph-memory"
     },
     {
@@ -639,7 +639,7 @@
       "description": "The Journey — a build-in-public book of a 60-day human+AI collaboration. Two voices (Tony & Mycroft), human + machine readable. Palo Alto AI Research Lab.",
       "fork": false,
       "name": "the-journey",
-      "pushed_at": "2026-12-19T05:34:42Z",
+      "pushed_at": "2026-12-21T05:34:56Z",
       "url": "https://github.com/tonydzi/the-journey"
     },
     {
@@ -656,7 +656,7 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-20T10:01:56Z",
+      "pushed_at": "2026-12-20T23:08:09Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
     },
     {
@@ -720,8 +720,8 @@
   "scope": {
     "own_archived": 0,
     "own_public_non_fork": 89,
-    "public_forks_excluded": 212,
-    "public_repositories": 301
+    "public_forks_excluded": 214,
+    "public_repositories": 303
   },
   "source": "GitHub public REST repositories and GraphQL merged/open PR search",
   "upstream_pull_requests": {
@@ -757,17 +757,17 @@
         "url": "https://github.com/huggingface/cookbook/pull/366"
       },
       {
-        "created_at": "2026-12-17T08:40:18Z",
-        "repository": "spikezz/intent-aligner",
-        "title": "Parse newer Claude Code sessions: skip unknown record types, strip system reminders",
-        "url": "https://github.com/spikezz/intent-aligner/pull/2"
+        "created_at": "2026-12-21T08:09:59Z",
+        "repository": "dapr/dapr-agents",
+        "title": "docs(examples): fix 03-llm-based-workflows README (missing helper, wrong paths) and use envRef",
+        "url": "https://github.com/dapr/dapr-agents/pull/1033"
       }
     ],
     "large_vendor_projects": 8,
-    "merged": 106,
-    "merged_projects": 59,
-    "open": 53,
-    "open_projects": 50,
+    "merged": 107,
+    "merged_projects": 60,
+    "open": 54,
+    "open_projects": 51,
     "projects": [
       {
         "last": "2026-10-05",
@@ -810,6 +810,11 @@
         "repository": "UKGovernmentBEIS/inspect_ai"
       },
       {
+        "last": "2026-12-20",
+        "merged": 1,
+        "repository": "shuxiachai/academic-commercialization-agent"
+      },
+      {
         "last": "2026-12-19",
         "merged": 1,
         "repository": "spikezz/intent-aligner"
@@ -823,11 +828,6 @@
         "last": "2026-12-19",
         "merged": 1,
         "repository": "NousResearch/hermes-agent"
-      },
-      {
-        "last": "2026-12-16",
-        "merged": 2,
-        "repository": "EverMind-AI/EverOS"
       }
     ]
   }
