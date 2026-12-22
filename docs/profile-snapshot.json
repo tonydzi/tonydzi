@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-21",
+  "as_of_utc": "2026-12-22",
   "owner": "tonydzi",
   "repositories": [
     {
@@ -47,7 +47,7 @@
       "description": "Claude Code and Codex marketplace: text-only agent skills and plugins by tonydzi",
       "fork": false,
       "name": "agent-plugins",
-      "pushed_at": "2026-12-20T00:14:27Z",
+      "pushed_at": "2026-12-22T08:09:24Z",
       "url": "https://github.com/tonydzi/agent-plugins"
     },
     {
@@ -63,7 +63,7 @@
       "description": "Why parallel Claude Code, Codex, Cursor and Antigravity sessions make your machine crawl: per-session MCP copies, orphaned helpers, broad searches, and what actually helps",
       "fork": false,
       "name": "agent-slowdown",
-      "pushed_at": "2026-12-19T04:52:15Z",
+      "pushed_at": "2026-12-22T03:47:49Z",
       "url": "https://github.com/tonydzi/agent-slowdown"
     },
     {
@@ -92,11 +92,35 @@
     },
     {
       "archived": false,
+      "description": "Read-only Apple Photos metadata reader for AI agents on macOS: probe a library, select photos by date, GPS radius or UUID, and group them into trips. Python stdlib, no network.",
+      "fork": false,
+      "name": "apple-photos-trips",
+      "pushed_at": "2026-12-22T08:37:36Z",
+      "url": "https://github.com/tonydzi/apple-photos-trips"
+    },
+    {
+      "archived": false,
+      "description": "Agent skill that turns any hypothesis into an argument map, not a verdict: five lenses, evidence ratings, a calibrated confidence tier, one self-contained HTML page. Stdlib only.",
+      "fork": false,
+      "name": "argument-map",
+      "pushed_at": "2026-12-22T08:34:46Z",
+      "url": "https://github.com/tonydzi/argument-map"
+    },
+    {
+      "archived": false,
       "description": "Tools that produce evidence about what an AI agent actually did — gates, attestation, output verification, benchmarks. Inclusion bar: name the artifact a human can inspect later.",
       "fork": false,
       "name": "awesome-verified-agents",
       "pushed_at": "2026-12-20T16:44:35Z",
       "url": "https://github.com/tonydzi/awesome-verified-agents"
+    },
+    {
+      "archived": false,
+      "description": "Agent skill: every Bay Area AI meetup, hackathon and summit in one .ics with 14 and 7 day reminders. Cerebral Valley sheet + 22 Luma calendars + community feeds.",
+      "fork": false,
+      "name": "bay-area-ai-events",
+      "pushed_at": "2026-12-22T09:50:50Z",
+      "url": "https://github.com/tonydzi/bay-area-ai-events"
     },
     {
       "archived": false,
@@ -239,7 +263,7 @@
       "description": "C(H+A)RM build diary — a CRM for Human & Agent collaboration, built in public with Claude Code. Framework: github.com/tonydzi/charm-os. English diary, longreads & reusable artifacts. RU: Telegram @ClawRus.",
       "fork": false,
       "name": "clawrush",
-      "pushed_at": "2026-12-20T10:45:29Z",
+      "pushed_at": "2026-12-22T01:33:07Z",
       "url": "https://github.com/tonydzi/clawrush"
     },
     {
@@ -295,7 +319,7 @@
       "description": "226 deep-research reports from Palo Alto AI Research Lab, distilled. Why we ran each one, and what we got. Multi-model methodology: every question fanned out to several frontier models, then reconciled. CC BY 4.0.",
       "fork": false,
       "name": "deep-research",
-      "pushed_at": "2026-12-21T04:26:06Z",
+      "pushed_at": "2026-12-22T08:29:45Z",
       "url": "https://github.com/tonydzi/deep-research"
     },
     {
@@ -305,6 +329,14 @@
       "name": "fleet-deploy",
       "pushed_at": "2026-11-14T05:18:19Z",
       "url": "https://github.com/tonydzi/fleet-deploy"
+    },
+    {
+      "archived": false,
+      "description": "Offline zero-token scanner that marks filler, bureaucratese, unsupported praise and AI-slop markers in English and Russian text. Line/col hits, JSON, --min exit code for CI. Stdlib only.",
+      "fork": false,
+      "name": "fluff-scan",
+      "pushed_at": "2026-12-22T08:34:48Z",
+      "url": "https://github.com/tonydzi/fluff-scan"
     },
     {
       "archived": false,
@@ -524,6 +556,14 @@
     },
     {
       "archived": false,
+      "description": "Stop your AI coding agent from posting a third unanswered comment on someone else's PR or issue. Claude Code PreToolUse hook + CLI check. Python stdlib and gh only.",
+      "fork": false,
+      "name": "pr-silence-gate",
+      "pushed_at": "2026-12-22T08:34:39Z",
+      "url": "https://github.com/tonydzi/pr-silence-gate"
+    },
+    {
+      "archived": false,
       "description": "Outbound ledger + daily harvest digest for your PRs and issues in other people's repos. One file, stdlib, gh CLI, zero LLM.",
       "fork": false,
       "name": "pr-watch",
@@ -596,6 +636,14 @@
     },
     {
       "archived": false,
+      "description": "Zero-LLM linter for agent skill folders: broken SKILL.md frontmatter, duplicate YAML keys, name collisions, sync-conflict copies, secret literals, rename stubs. Stdlib Python.",
+      "fork": false,
+      "name": "skill-shelf-guard",
+      "pushed_at": "2026-12-22T08:34:51Z",
+      "url": "https://github.com/tonydzi/skill-shelf-guard"
+    },
+    {
+      "archived": false,
       "description": "Import a third-party agent skill without installing it: quarantine, scan, read with no tools, rewrite natively, eval gate. MIT.",
       "fork": false,
       "name": "skill-transplant",
@@ -615,7 +663,7 @@
       "description": "Memory for Claude Code, Cursor and Codex over the markdown notes you already keep: an MCP server that follows your [[wikilinks]] as a graph. Local index files, no LLM API key, MIT. Works with Obsidian vaults.",
       "fork": false,
       "name": "sqlite-graph-memory",
-      "pushed_at": "2026-12-20T15:47:46Z",
+      "pushed_at": "2026-12-21T21:38:52Z",
       "url": "https://github.com/tonydzi/sqlite-graph-memory"
     },
     {
@@ -656,8 +704,16 @@
       "description": "START HERE — Anton Dziatkovskii, one page of proof",
       "fork": false,
       "name": "tonydzi.github.io",
-      "pushed_at": "2026-12-20T23:08:09Z",
+      "pushed_at": "2026-12-21T11:42:31Z",
       "url": "https://github.com/tonydzi/tonydzi.github.io"
+    },
+    {
+      "archived": false,
+      "description": "Zero-token gate: checks every quote in a follow-up or recap against the call transcript (found, spliced across speakers, missing) and makes each 'you said' line be confirmed. Stdlib only.",
+      "fork": false,
+      "name": "transcript-quote-check",
+      "pushed_at": "2026-12-22T08:37:33Z",
+      "url": "https://github.com/tonydzi/transcript-quote-check"
     },
     {
       "archived": false,
@@ -719,9 +775,9 @@
   "schema": "public-profile-snapshot/v1",
   "scope": {
     "own_archived": 0,
-    "own_public_non_fork": 89,
-    "public_forks_excluded": 214,
-    "public_repositories": 303
+    "own_public_non_fork": 96,
+    "public_forks_excluded": 218,
+    "public_repositories": 314
   },
   "source": "GitHub public REST repositories and GraphQL merged/open PR search",
   "upstream_pull_requests": {
@@ -757,17 +813,17 @@
         "url": "https://github.com/huggingface/cookbook/pull/366"
       },
       {
-        "created_at": "2026-12-21T08:09:59Z",
-        "repository": "dapr/dapr-agents",
-        "title": "docs(examples): fix 03-llm-based-workflows README (missing helper, wrong paths) and use envRef",
-        "url": "https://github.com/dapr/dapr-agents/pull/1033"
+        "created_at": "2026-12-22T08:08:35Z",
+        "repository": "hanishrao/collective-ai-tools",
+        "title": "Add fluff-scan to Writing",
+        "url": "https://github.com/hanishrao/collective-ai-tools/pull/880"
       }
     ],
     "large_vendor_projects": 8,
-    "merged": 107,
-    "merged_projects": 60,
-    "open": 54,
-    "open_projects": 51,
+    "merged": 109,
+    "merged_projects": 61,
+    "open": 57,
+    "open_projects": 53,
     "projects": [
       {
         "last": "2026-10-05",
@@ -810,6 +866,11 @@
         "repository": "UKGovernmentBEIS/inspect_ai"
       },
       {
+        "last": "2026-12-22",
+        "merged": 2,
+        "repository": "aaronsb/obsidian-mcp-plugin"
+      },
+      {
         "last": "2026-12-20",
         "merged": 1,
         "repository": "shuxiachai/academic-commercialization-agent"
@@ -823,11 +884,6 @@
         "last": "2026-12-19",
         "merged": 2,
         "repository": "rhesis-ai/rhesis"
-      },
-      {
-        "last": "2026-12-19",
-        "merged": 1,
-        "repository": "NousResearch/hermes-agent"
       }
     ]
   }
