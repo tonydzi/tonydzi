@@ -145,11 +145,11 @@ The DOI links identify the individual research records; earlier versions remain 
 [Clawrush](https://github.com/tonydzi/clawrush) records what was built, what broke and what was learned. The feed below updates automatically. [The Journey](https://github.com/tonydzi/the-journey) is the longer build-in-public book, with human-readable chapters and a machine-readable edition.
 
 <!-- BLOG-POST-LIST:START -->
+- [Need AI events in the Bay Area? Use this skill](https://github.com/tonydzi/clawrush/blob/main/longreads/bay-area-ai-events-skill-2026-12-21.md) &nbsp;<sub>Dec 22, 2026</sub>
+- [Lexical vs semantic mode of obsidian-second-brain on 30 of our own queries: 18 vs 28 targets in the top six](https://github.com/tonydzi/clawrush/blob/main/longreads/notes-search-bench-2026-12-21.md) &nbsp;<sub>Dec 21, 2026</sub>
 - [&quot;Model 8 Is Locked Away&quot;: Checking a Viral Anthropic Rumor Claim by Claim](https://github.com/tonydzi/clawrush/blob/main/longreads/model-8-rumor-check-anthropic-2026-12-11.md) &nbsp;<sub>Dec 19, 2026</sub>
 - [We Removed the &quot;Be Extra Careful&quot; Crutches From Our Prompts: 1,000 Tickets, 7 Models](https://github.com/tonydzi/clawrush/blob/main/longreads/prompt-crutches-1000-tickets-7-models-2026-12-15.md) &nbsp;<sub>Dec 19, 2026</sub>
-- [Does a graph help an agent remember its own sessions? 1,034 questions on our last 1,000 Claude Code sessions](https://github.com/tonydzi/clawrush/blob/main/longreads/graph-rag-1000-sessions-2026-12-18.md) &nbsp;<sub>Dec 19, 2026</sub>
-- [Is it the time of graph RAG? 912 questions on our own notes, 9 models, and five deep-research reports](https://github.com/tonydzi/clawrush/blob/main/longreads/graph-rag-912-questions-and-landscape-2026-12-18.md) &nbsp;<sub>Dec 18, 2026</sub>
-- [Giving 11 model configurations our link graph: no gain on facts, and 46 wrong answers about links went to 0](https://github.com/tonydzi/clawrush/blob/main/longreads/graph-agent-answers-11-configs-2026-12-08.md) &nbsp;<sub>Dec 9, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [Does a graph help an agent remember its own sessions? 1,034 questions on our last 1,000 Claude Code sessions](https://github.com/tonydzi/clawrush/blob/main/longreads/graph-rag-1000-sessions-2026-12-18.md) &nbsp;<sub>Dec 19, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 ## Working approach
 
